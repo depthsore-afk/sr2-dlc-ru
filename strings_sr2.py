@@ -20,7 +20,24 @@ WORD = Struct("<I")
 # patch_ru maps А..я into the game's font slots U+0123..U+0162.
 TO_GAME = {c: c - 0x2ED for c in range(ord("А"), ord("я") + 1)}
 FROM_GAME = {v: k for k, v in TO_GAME.items()}
-TOKENS = re.compile(r'\[[^\]]+\]|\{[^}]+\}|%(?:\.\d+)?l?[a-zA-Z%]|\n\d*')
+TOKENS = re.compile(r'\[[^\]]+\]|\{[^}]+\}|%(?:\.\d+)?l?[a-zA-Z%]|\n(?:[0-9]+\Z)?')
+
+# Only numeric suffixes on their own final line are subtitle timings.
+# Give flashes a 1.4 s floor, then taper from +50% to ~35% for longer lines.
+DISPLAY_MS = {
+    500: 1400, 600: 1400, 750: 1400, 800: 1400,
+    1000: 1500, 1250: 1850, 1500: 2200, 1750: 2500,
+    2000: 2800, 2500: 3500, 3500: 4750, 3750: 5100,
+    4000: 5400, 4500: 6100, 5000: 6750, 7500: 10150, 8000: 10800,
+}
+
+
+def retime_dialogue(source):
+    """Apply once to the stock source, never to previously edited timings."""
+    body, separator, suffix = source.rpartition("\n")
+    if not separator or not suffix.isdecimal():
+        return source
+    return body + separator + str(DISPLAY_MS.get(int(suffix), suffix))
 
 
 def check(ok, message):
@@ -84,7 +101,11 @@ def pack(template, review, *, compact=False):
         text = row["ru"]
         check(text.strip() and all(c in '\n' or ' ' <= c <= '~' or ord(c) in TO_GAME
                                    for c in text), f"unsupported text #{i}")
-        check(TOKENS.findall(text) == TOKENS.findall(ref["source"]), f"tokens #{i}")
+        # Identity round trips and older reviews retain their original durations.
+        source = ref["source"]
+        tokens = TOKENS.findall(text)
+        check(tokens == TOKENS.findall(source) or
+              tokens == TOKENS.findall(retime_dialogue(source)), f"tokens #{i}")
         payload = text.translate(TO_GAME).encode("utf-16-be") + b'\0\0'
         start = ref["offset"]
         if compact:

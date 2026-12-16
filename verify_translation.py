@@ -5,7 +5,7 @@ import struct
 import re
 from pathlib import Path
 
-from strings_sr2 import TOKENS, check, extract, pack
+from strings_sr2 import TOKENS, check, extract, pack, retime_dialogue
 
 
 # dlc_us is a byte-identical copy of 40a012c:dlc_ru.le_strings.
@@ -59,19 +59,26 @@ def verify():
     check(extract(patch)[0]["source"].startswith("Если вы извлечете"), "font map")
     check(pack(source, review) == target, "review does not reproduce target")
     token_count = 0
+    timed_count = 0
     for ref, actual, edit in zip(extract(source), extract(target), review, strict=True):
         i = ref["index"]
         for field in ("index", "hash", "slot", "offset"):
             check(ref[field] == actual[field], f"{field} mismatch at {i}")
         a, b = ref["source"], actual["source"]
         check(b == edit["ru"], f"text mismatch at {i}")
-        check(TOKENS.findall(a) == TOKENS.findall(b), f"markup at {i}")
+        expected = retime_dialogue(a)
+        check(TOKENS.findall(expected) == TOKENS.findall(b), f"markup at {i}")
+        if expected != a:
+            timed_count += 1
+        if 642 <= i <= 665:
+            check(b == "  ".join(b.split()), f"title spacing at {i}")
         token_count += len(TOKENS.findall(a))
         check(re.findall(r'^ *| *$', a, re.M) == re.findall(r'^ *| *$', b, re.M),
               f"boundary spaces at {i}")
         check(a != b or TOKENS.sub('', a).strip(': ') in ('', 'Unkut', 'MVP', 'SWAT'),
               f"untranslated at {i}")
-    print(f"982 records, {token_count} tokens including line breaks and timings. "
+    check(timed_count == 150, "unexpected retimed dialogue count")
+    print(f"982 records, {token_count} tokens including {timed_count} updated timings. "
           "All offsets, IDs, slots, text and byte round trips OK.")
 
 
