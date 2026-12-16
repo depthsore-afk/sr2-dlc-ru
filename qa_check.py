@@ -5,7 +5,7 @@ import struct
 from pathlib import Path
 
 from extract import FROM_GAME, TO_GAME, check, extract, make_review
-from repack import TOKENS, is_dialogue, normalize, pack, split_duration, validate_markup
+from repack import TOKENS, normalize, pack, split_duration, validate_markup
 
 
 # dlc_us is a byte-identical copy of 40a012c:dlc_ru.le_strings.
@@ -17,8 +17,11 @@ BRANDS = (
     "Tornado", "Peewee", "Scout Prototype", "Movember", "Purgatory", "Motel Marquart",
     "Corporate Warfare", "Ultor Exposed", "Blood In, Blood Out: The Johnny Gat Story",
 )
-# These seven broadcasts each occupy a single record, with no separate cue times.
-BROADCASTS = {369, *range(636, 642)}
+
+
+def is_dialogue(index):
+    return (263 <= index <= 373 or 404 <= index <= 633 or
+            636 <= index <= 641 or 666 <= index <= 946)
 
 
 def verify_alphabet():
@@ -60,22 +63,21 @@ def verify_layout(stock, target, review):
 
 
 def verify_text(rows):
-    tokens = timed = wrapped = 0
+    tokens = timed = 0
+    breaks = []
     variants = {}
     for row in rows:
         i, source, text = row["index"], row["source"], row["ru"]
         check(text == normalize(text), f"unsupported Russian letter #{i}")
-        validate_markup(i, source, text, release=True)
+        validate_markup(i, source, text)
         tokens += len(TOKENS.findall(source))
         english = source.replace("Channel Six", "Channel 6").replace("channel six", "Channel 6")
         for name in BRANDS:
             check(english.count(name) == text.count(name), f"{name} mismatch #{i}")
         check(source != text or TOKENS.sub("", source).strip(": ") in ("", "Unkut", "MVP", "SWAT"),
               f"untranslated #{i}")
-        if 642 <= i <= 665:
-            check(text == "  ".join(text.split()), f"title spacing #{i}")
-
         body, ms = split_duration(text)
+        breaks.extend([i] * body.count("\n"))
         key = split_duration(source)[0].strip()
         check(variants.setdefault(key, body.strip()) == body.strip(), f"variant mismatch #{i}")
         if ms:
@@ -85,16 +87,11 @@ def verify_text(rows):
         speech = body.strip()
         check(speech.endswith((".", "!", "?")), f"missing punctuation #{i}")
         check(speech.count('"') % 2 == 0, f"unpaired quotes #{i}")
-        lines = speech.split("\n")
-        lengths = [len(line) for line in lines]
-        check(len(speech) <= 55 or len(lines) == 2, f"missing wrap #{i}")
-        check(min(lengths) * 2 >= max(lengths), f"unbalanced lines #{i}")
-        check(i in BROADCASTS or max(lengths) <= 60, f"overlong line #{i}")
-        wrapped += len(lines) == 2
 
     check(timed == 150, "unexpected dialogue timer count")
-    print(f"{len(rows)} records, {tokens} engine tokens, {timed} timers, "
-          f"{wrapped} manually wrapped subtitles.")
+    check(breaks == [151, 152], f"unexpected non-timer breaks at {breaks}")
+    print(f"{len(rows)} records, {tokens} engine tokens, {timed} stock timers, "
+          f"{len(breaks)} score panel breaks, no manual dialogue wraps.")
 
 
 def verify():

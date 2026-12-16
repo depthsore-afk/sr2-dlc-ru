@@ -13,17 +13,7 @@ from pathlib import Path
 
 from extract import TO_GAME, WORD, check, extract
 
-# Only numeric suffixes on their own final line are subtitle timings.
-# Give flashes a 1.4 s floor, then taper from +50% to ~35% for longer lines.
-DISPLAY_MS = {
-    500: 1400, 600: 1400, 750: 1400, 800: 1400,
-    1000: 1500, 1250: 1850, 1500: 2200, 1750: 2500,
-    2000: 2800, 2500: 3500, 3500: 4750, 3750: 5100,
-    4000: 5400, 4500: 6100, 5000: 6750, 7500: 10150, 8000: 10800,
-}
-
-
-# Timing is metadata. An editorial line break may occur before this suffix.
+# SR2 wraps dialogue itself and reads the final numeric line as a sync cue.
 DURATION = re.compile(r"\n([0-9]+)\Z")
 TOKENS = re.compile(r"\[[^\]\n]+\]|\{[^}\n]+\}|%(?:\.\d+)?l?[a-zA-Z%]")
 FOLD = str.maketrans({"\u0451": "е", "\u0401": "Е"})
@@ -33,11 +23,6 @@ def normalize(text):
     return text.translate(FOLD)
 
 
-def is_dialogue(index):
-    return (263 <= index <= 373 or 404 <= index <= 633 or
-            636 <= index <= 641 or 666 <= index <= 946)
-
-
 def split_duration(text):
     match = DURATION.search(text)
     if match:
@@ -45,25 +30,17 @@ def split_duration(text):
     return text, None
 
 
-def validate_markup(index, source, text, *, release=False):
-    """Permit one visual wrap in speech. Keep HUD and timer breaks distinct."""
+def validate_markup(index, source, text):
+    """Keep the original cue and preserve the score panels' line layout."""
     original, old = split_duration(source)
     body, new = split_duration(text)
-    expected = str(DISPLAY_MS.get(int(old), old)) if old else None
-    # Raw identity exports and previous translations can retain stock timings.
-    check(new == expected or (not release and new == old), f"duration #{index}")
-    check(TOKENS.findall(original) == TOKENS.findall(body), f"markup #{index}")
+    check(new == old, f"duration #{index}")
+    check(original.count("\n") == body.count("\n"), f"line breaks #{index}")
+    for before, after in zip(original.split("\n"), body.split("\n"), strict=True):
+        check(TOKENS.findall(before) == TOKENS.findall(after), f"markup #{index}")
     check(not re.search(r"[\[\]{}%]", TOKENS.sub("", body)), f"stray markup #{index}")
-    if is_dialogue(index) and "\n" not in original:
-        lines = body.strip(" ").split("\n")
-        check(len(lines) <= 2 and all(line and line == line.strip() and
-                                     not line.isdecimal() for line in lines),
-              f"subtitle break #{index}")
-        body = " ".join(body.split("\n"))
-    else:
-        # In a score panel both the line break and placeholder placement matter.
-        check([TOKENS.findall(line) for line in original.split("\n")] ==
-              [TOKENS.findall(line) for line in body.split("\n")], f"line breaks #{index}")
+    if 642 <= index <= 665:
+        check(text == " ".join(text.split()), f"title spacing #{index}")
     # Original boundary spaces can be significant, especially in the score UI.
     for pattern in (r"^ *", r" *$"):
         check(re.findall(pattern, original, re.M) == re.findall(pattern, body, re.M),
