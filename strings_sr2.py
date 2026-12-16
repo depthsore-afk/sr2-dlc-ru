@@ -3,6 +3,10 @@
 python3 strings_sr2.py extract dlc_us.le_strings > english.json
 python3 strings_sr2.py extract patch_ru.le_strings > patch.json
 python3 strings_sr2.py pack dlc_us.le_strings translation_review.json dlc_ru.le_strings
+
+By default pack replaces text in place without moving any record. --compact
+instead writes consecutive variable-length records as in the stock tables.
+All offsets are absolute byte positions of the 32-bit record hashes.
 """
 import argparse
 import json
@@ -24,15 +28,17 @@ def check(ok, message):
         raise ValueError(message)
 
 
-def extract(data):
+def extract(data, *, compact=False):
     """Return records in physical (dialogue) order, retaining their lookup slots."""
     magic, version, buckets, count = HEADER.unpack_from(data)
     check((magic, version) == (0xA84C7F73, 1), "unknown header")
+    check(buckets and count, "empty table")
     cursor = HEADER.size + buckets * BUCKET.size
     check(cursor + WORD.size * count <= len(data), "truncated directory")
     slots = {}
     for i, (size, start) in enumerate(iter_unpack("<II", data[HEADER.size:cursor])):
         check(start == (cursor if size else 0xFFFFFFFF), f"bad bucket {i}")
+        check(size <= count - len(slots), f"oversized bucket {i}")
         for _ in range(size):
             offset, = WORD.unpack_from(data, cursor)
             check(offset not in slots, f"duplicate offset {offset}")
@@ -40,27 +46,38 @@ def extract(data):
             cursor += WORD.size
     check(len(slots) == count, "wrong offset count")
     records = []
-    for offset, (slot, bucket) in sorted(slots.items()):
+    offsets = sorted(slots)
+    for offset, end in zip(offsets, offsets[1:] + [len(data)]):
+        slot, bucket = slots[offset]
+        check(offset % 2 == end % 2 == 0 and offset + 6 <= end <= len(data),
+              f"invalid record bounds {offset}:{end}")
         check(offset == cursor, f"offset {offset} expected {cursor}")
         key, = WORD.unpack_from(data, cursor)
         check((key >> 24) % buckets == bucket, f"misplaced hash {key:08x}")
         cursor += WORD.size
         start = cursor
         while data[cursor:cursor + 2] != b'\0\0':
-            check(cursor + 2 <= len(data), f"missing terminator at {offset}")
+            check(cursor + 2 < end, f"missing terminator at {offset}")
             cursor += 2
         value = data[start:cursor].decode("utf-16-be").translate(FROM_GAME)
         records.append(dict(index=len(records), hash=f"{key:08x}", slot=slot,
                             offset=offset, source=value))
         cursor += 2
-    check(cursor == len(data), "trailing data")
+        if compact:
+            check(cursor == end, f"unexpected gap at {cursor}")
+        check(not any(data[cursor:end]), f"nonzero tail at {cursor}")
+        cursor = end
     return records
 
 
-def pack(template, review):
+def pack(template, review, *, compact=False):
+    """Keep the entire lookup table and hash locations intact unless compacting."""
     original = extract(template)
     check(len(review) == len(original), "record count changed")
-    output = bytearray(template[:original[0]["offset"]])
+    output = bytearray(template)
+    if compact:
+        del output[original[0]["offset"]:]
+    ends = [r["offset"] for r in original[1:]] + [len(template)]
     for row, ref in zip(review, original):
         i = ref["index"]
         check(all(row[k] == v for k, v in ref.items()), f"source mismatch #{i}")
@@ -68,9 +85,18 @@ def pack(template, review):
         check(text.strip() and all(c in '\n' or ' ' <= c <= '~' or ord(c) in TO_GAME
                                    for c in text), f"unsupported text #{i}")
         check(TOKENS.findall(text) == TOKENS.findall(ref["source"]), f"tokens #{i}")
-        WORD.pack_into(output, ref["slot"], len(output))
-        output.extend(WORD.pack(int(ref["hash"], 16)))
-        output.extend(text.translate(TO_GAME).encode("utf-16-be") + b'\0\0')
+        payload = text.translate(TO_GAME).encode("utf-16-be") + b'\0\0'
+        start = ref["offset"]
+        if compact:
+            WORD.pack_into(output, ref["slot"], len(output))
+            output.extend(template[start:start + WORD.size])
+            output.extend(payload)
+        else:
+            start += WORD.size
+            capacity = ends[i] - start
+            check(len(payload) <= capacity,
+                  f"record #{i}: {len(payload)//2 - 1} units exceed {capacity//2 - 1}")
+            output[start:ends[i]] = payload.ljust(capacity, b'\0')
     return bytes(output)
 
 
@@ -82,13 +108,15 @@ if __name__ == "__main__":
     build.add_argument("file", type=Path)
     build.add_argument("review", type=Path)
     build.add_argument("output", type=Path)
+    build.add_argument("--compact", action="store_true",
+                       help="recalculate offsets and omit unused slot space")
     args = parser.parse_args()
     data = args.file.read_bytes()
     if args.action == "extract":
         print(json.dumps(extract(data), ensure_ascii=False, indent=2))
     else:
         rows = json.loads(args.review.read_text(encoding="utf8"))
-        result = pack(data, rows)
+        result = pack(data, rows, compact=args.compact)
         check([r["source"] for r in extract(result)] == [r["ru"] for r in rows],
               "decoded text mismatch")
         args.output.write_bytes(result)
