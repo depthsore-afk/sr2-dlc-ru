@@ -69,7 +69,7 @@
     "slot": 4464,
     "offset": 5168,
     "source": "Phone Sex",
-    "ru": "Сексфон"
+    "ru": "Сексофон"
   },
   {
     "index": 9,
@@ -85,7 +85,7 @@
     "slot": 3824,
     "offset": 5218,
     "source": "Tag Team",
-    "ru": "В паре"
+    "ru": "На пару"
   },
   {
     "index": 11,
@@ -117,7 +117,7 @@
     "slot": 1848,
     "offset": 5334,
     "source": "Rookie Stuntman",
-    "ru": "Первый трюк"
+    "ru": "Дебют каскадера"
   },
   {
     "index": 15,
@@ -133,7 +133,7 @@
     "slot": 3320,
     "offset": 5398,
     "source": "Not all players in the lobby have the level: %ls.  The selected map has been changed to %ls.",
-    "ru": "Карта %ls есть не у всех игроков в лобби. Вместо нее выбрана %ls."
+    "ru": "Карта %ls есть не у всех в лобби. Выбрана карта %ls."
   },
   {
     "index": 17,
@@ -189,7 +189,7 @@
     "slot": 3972,
     "offset": 5808,
     "source": "Bodies not dumped in time",
-    "ru": "Тела не сброшены в срок"
+    "ru": "Тела не сброшены вовремя"
   },
   {
     "index": 24,
@@ -333,7 +333,7 @@
     "slot": 4844,
     "offset": 7230,
     "source": "Kill the [format][color:red]Ultor Guards[/format]",
-    "ru": "Убейте [format][color:red]охрану Ultor[/format]"
+    "ru": "Убейте [format][color:red]бойцов Ultor[/format]"
   },
   {
     "index": 42,
@@ -365,7 +365,7 @@
     "slot": 4872,
     "offset": 7714,
     "source": "Park the truck near the APC and get out to recover the body",
-    "ru": "Встаньте у БТР, выйдите из грузовика и заберите тело"
+    "ru": "Встаньте рядом с БТР, выйдите из грузовика и заберите тело"
   },
   {
     "index": 46,
@@ -381,7 +381,7 @@
     "slot": 3068,
     "offset": 7890,
     "source": "Flatbed truck escaped",
-    "ru": "Грузовик ушел"
+    "ru": "Грузовик скрылся"
   },
   {
     "index": 48,
@@ -405,7 +405,7 @@
     "slot": 4772,
     "offset": 8048,
     "source": "Stop the [format][color:red]truck[/format] without destroying it",
-    "ru": "Остановите [format][color:red]грузовик[/format], не разбив его"
+    "ru": "Остановите [format][color:red]грузовик[/format], не взорвав его"
   },
   {
     "index": 51,
@@ -485,7 +485,7 @@
     "slot": 3140,
     "offset": 8872,
     "source": "Drive Tera to the truck at [format][color:teal]Camp Claflin[/format]",
-    "ru": "Отвезите Теру к фуре в [format][color:teal]лагерь Клафлин[/format]"
+    "ru": "Везите Теру к фуре в [format][color:teal]лагерь Клафлин[/format]"
   },
   {
     "index": 61,
@@ -493,7 +493,7 @@
     "slot": 4376,
     "offset": 9014,
     "source": "The Saints have left [format][color:green]weapons[/format] around the camp to use in defending the truck",
-    "ru": "В лагере Святые припрятали [format][color:green]оружие[/format] для защиты грузовика"
+    "ru": "Для защиты грузовика Святые оставили в лагере [format][color:green]оружие[/format]"
   },
   {
     "index": 62,
@@ -589,7 +589,7 @@
     "slot": 3352,
     "offset": 10572,
     "source": "[format][color:red]Ultor[/format] are jumping the gorge to attack from the North",
-    "ru": "Атака с севера! [format][color:red]Бойцы Ultor[/format] летят через ущелье"
+    "ru": "Атака с севера! [format][color:red]Бойцы Ultor[/format] прыгают через ущелье"
   },
   {
     "index": 74,
@@ -597,7 +597,7 @@
     "slot": 4676,
     "offset": 10738,
     "source": "Drive the [format][color:green]truck[/format] over to the [format][color:teal]news van[/format]",
-    "ru": "Подгоните [format][color:green]грузовик[/format] к [format][color:teal]фургону прессы[/format]"
+    "ru": "Подгоните [format][color:green]грузовик[/format] к [format][color:teal]телефургону[/format]"
   },
   {
     "index": 75,
@@ -685,7 +685,7 @@
     "slot": 1784,
     "offset": 12066,
     "source": "The truck is ready to go to the next pump",
-    "ru": "Можно ехать к следующему насосу"
+    "ru": "Пора ехать к следующему насосу"
   },
   {
     "index": 86,
@@ -709,7 +709,7 @@
     "slot": 1556,
     "offset": 12560,
     "source": "The truck is ready, you'll need to defend it as it is driven back to the dock",
-    "ru": "Цистерна полна. Прикройте ее по пути к причалу"
+    "ru": "Цистерна полна. Прикройте ее на пути к причалу"
   },
   {
     "index": 89,
@@ -749,7 +749,7 @@
     "slot": 2008,
     "offset": 13196,
     "source": "The first truck has arrived at the dock. [format][color:green]Two trucks[/format] remain on the island",
-    "ru": "Первая цистерна у причала. На острове еще [format][color:green]две цистерны[/format]"
+    "ru": "Первая цистерна у причала. На острове еще [format][color:green]две[/format]"
   },
   {
     "index": 94,
@@ -757,7 +757,7 @@
     "slot": 1844,
     "offset": 13406,
     "source": "The second truck has arrived at the dock. [format][color:green]One truck[/format] remains on the island",
-    "ru": "Вторая цистерна у причала. На острове осталась [format][color:green]одна цистерна[/format]"
+    "ru": "Вторая цистерна у причала. На острове осталась [format][color:green]одна[/format]"
   },
   {
     "index": 95,
@@ -781,7 +781,7 @@
     "slot": 3136,
     "offset": 13820,
     "source": "Don't hurt the guards, they are here to help you",
-    "ru": "Не трогайте охранников, они на вашей стороне"
+    "ru": "Не трогайте охранников! Они на вашей стороне"
   },
   {
     "index": 98,
@@ -869,7 +869,7 @@
     "slot": 1440,
     "offset": 15408,
     "source": "The [format][color:red]target[/format] is a mime on the sidewalk below you",
-    "ru": "Ваша [format][color:red]цель[/format] - мим на тротуаре прямо под вами"
+    "ru": "Ваша [format][color:red]цель[/format] - мим внизу, на тротуаре"
   },
   {
     "index": 109,
@@ -909,7 +909,7 @@
     "slot": 3420,
     "offset": 16150,
     "source": "[format][color:red]Three runners[/format] are coming down from the lighthouse, don't let them reach the finish line",
-    "ru": "От маяка спускаются [format][color:red]три бегуна[/format]. Не дайте им добежать до финиша"
+    "ru": "От маяка спускаются [format][color:red]три бегуна[/format]. Не дайте им финишировать!"
   },
   {
     "index": 114,
@@ -917,7 +917,7 @@
     "slot": 4372,
     "offset": 16386,
     "source": "One of the [format][color:red]targets[/format] is on to you, he's making a run for it",
-    "ru": "Одна из [format][color:red]целей[/format] вас засекла и бросилась бежать"
+    "ru": "Одна из [format][color:red]целей[/format] вас засекла и бросилась наутек"
   },
   {
     "index": 115,
@@ -925,7 +925,7 @@
     "slot": 4288,
     "offset": 16562,
     "source": "The [format][color:red]target[/format] is coming out of a hotel across the road. Hurry a limo is coming to take him",
-    "ru": "[format][color:red]Цель[/format] выходит из отеля напротив. Живее, за ней едет лимузин!"
+    "ru": "[format][color:red]Цель[/format] выходит из отеля напротив. За ней едет лимузин!"
   },
   {
     "index": 116,
@@ -1053,7 +1053,7 @@
     "slot": 3256,
     "offset": 18466,
     "source": "The Co-op Competitive Mode will begin next time you start a mission or stronghold",
-    "ru": "Соперничество начнется со следующей миссии или штурма укрепления"
+    "ru": "Соперничество начнется со следующей миссии или штурма укрепления."
   },
   {
     "index": 132,
@@ -1061,7 +1061,7 @@
     "slot": 3164,
     "offset": 18634,
     "source": "[format][color:#AF0000FF]%ls[/format] has turned off the Co-op Competitive Mode",
-    "ru": "[format][color:#AF0000FF]%ls[/format] отключает режим соперничества"
+    "ru": "[format][color:#AF0000FF]%ls[/format] отключает режим соперничества."
   },
   {
     "index": 133,
@@ -1077,7 +1077,7 @@
     "slot": 1348,
     "offset": 18812,
     "source": "You have unlocked Tera as a homie, call her on your cell phone to have her help you out.",
-    "ru": "Теперь Тера в вашей банде. Нужна подмога? Позвоните ей."
+    "ru": "Теперь Тера в вашей банде. Нужна подмога? Звоните ей на мобильный."
   },
   {
     "index": 135,
@@ -1101,7 +1101,7 @@
     "slot": 2848,
     "offset": 19080,
     "source": "You have unlocked Tera's Sports Car, now available at your crib garage",
-    "ru": "Спорткар Теры теперь в гараже у вас дома"
+    "ru": "Спорткар Теры уже ждет вас в гараже."
   },
   {
     "index": 138,
@@ -1125,7 +1125,7 @@
     "slot": 2480,
     "offset": 19312,
     "source": "You now have unlimited rockets available at your cribs.",
-    "ru": "Теперь у вас дома ракеты не кончатся."
+    "ru": "Теперь дома у вас неограниченный запас ракет."
   },
   {
     "index": 141,
@@ -1149,7 +1149,7 @@
     "slot": 4452,
     "offset": 19500,
     "source": "Press {ACTION_IMG} to start Stuntmen diversion",
-    "ru": "Нажмите {ACTION_IMG}, чтобы начать \"Трюкачи\""
+    "ru": "Нажмите {ACTION_IMG}, чтобы начать \"Трюкачи\"."
   },
   {
     "index": 144,
@@ -1157,7 +1157,7 @@
     "slot": 1436,
     "offset": 19598,
     "source": "You have %d seconds to perform a silver level driving stunt or better",
-    "ru": "За %d сек. выполните трюк на машине хотя бы на серебро"
+    "ru": "За %d сек. выполните трюк на машине хотя бы на серебро."
   },
   {
     "index": 145,
@@ -1197,7 +1197,7 @@
     "slot": 1236,
     "offset": 19982,
     "source": "You have %d seconds to perform %ls to silver level or better",
-    "ru": "За %d сек. выполните трюк \"%ls\" хотя бы на серебро"
+    "ru": "За %d сек. выполните трюк \"%ls\" хотя бы на серебро."
   },
   {
     "index": 150,
@@ -1205,7 +1205,7 @@
     "slot": 2420,
     "offset": 20108,
     "source": "Waiting for %ls to finish performing a stunt.",
-    "ru": "Ждем, пока %ls закончит трюк."
+    "ru": "Ждем, пока %ls завершит трюк."
   },
   {
     "index": 151,
@@ -2005,7 +2005,7 @@
     "slot": 4368,
     "offset": 28478,
     "source": "[image:ui_dlc_menu_icon]Balding Mullet",
-    "ru": "[image:ui_dlc_menu_icon]Лысый маллет"
+    "ru": "[image:ui_dlc_menu_icon]Маллет и плешь"
   },
   {
     "index": 251,
@@ -2069,7 +2069,7 @@
     "slot": 3772,
     "offset": 29080,
     "source": "[image:ui_dlc_menu_icon]Full Face, Trimmed",
-    "ru": "[image:ui_dlc_menu_icon]Борода под машинку"
+    "ru": "[image:ui_dlc_menu_icon]Ухоженная борода"
   },
   {
     "index": 259,
@@ -2085,7 +2085,7 @@
     "slot": 3416,
     "offset": 29240,
     "source": "[image:ui_dlc_menu_icon]Handlebar",
-    "ru": "[image:ui_dlc_menu_icon]Лихие усы"
+    "ru": "[image:ui_dlc_menu_icon]Усы дугой"
   },
   {
     "index": 261,
@@ -2157,7 +2157,7 @@
     "slot": 2992,
     "offset": 29962,
     "source": "No one cares about an undead gang member...but everybody hates a big corporation.",
-    "ru": "Да кому интересна девчонка-зомби из банды? А крупный бизнес ненавидят все."
+    "ru": "Да кому есть дело до зомби из банды?\nА вот корпорации ненавидят все."
   },
   {
     "index": 270,
@@ -2165,7 +2165,7 @@
     "slot": 4904,
     "offset": 30130,
     "source": "This doesn't make any sense.  You handed them a huge story.",
-    "ru": "Не понимаю. Ты им такую сенсацию на блюдечке..."
+    "ru": "Как так? Ты им на блюдечке такую сенсацию..."
   },
   {
     "index": 271,
@@ -2181,7 +2181,7 @@
     "slot": 3592,
     "offset": 30350,
     "source": "If they want proof our best bet is to get our hands on the chemicals while Ultor is moving them.",
-    "ru": "Нужны улики? Достанем образцы химикатов. Проще всего перехватить груз Ultor в пути."
+    "ru": "Нужны улики? Добудем образцы химикатов.\nПроще всего перехватить груз Ultor в пути."
   },
   {
     "index": 273,
@@ -2197,7 +2197,7 @@
     "slot": 4768,
     "offset": 30590,
     "source": "It's live TV, anything can happen.",
-    "ru": "Это прямой эфир! Мало ли что..."
+    "ru": "Прямой эфир! Тут всякое бывает."
   },
   {
     "index": 275,
@@ -2213,7 +2213,7 @@
     "slot": 3492,
     "offset": 30700,
     "source": "Listen smartass, you have no idea how hard it is to be in front of the camera.",
-    "ru": "Ой, хорош умничать. Ты хоть знаешь, каково это - работать на камеру?"
+    "ru": "Ой, хорош умничать. Ты хоть знаешь,\nкаково это - работать на камеру?"
   },
   {
     "index": 277,
@@ -2221,7 +2221,7 @@
     "slot": 3768,
     "offset": 30862,
     "source": "Yeah, but you didn't care if you did a bad job all you had to do was kill a ninja with a chainsaw.",
-    "ru": "Да тебе было насрать, как ты там смотришься. Всего и дел - распилить ниндзя бензопилой."
+    "ru": "Да тебе было насрать, как ты смотришься в кадре.\nВсего и дел - распилить ниндзя бензопилой."
   },
   {
     "index": 278,
@@ -2237,7 +2237,7 @@
     "slot": 4556,
     "offset": 31148,
     "source": "That's right Jane.  The Ultor Corporation has been using a secret R&D lab to conduct unethical experiments on the citizens of Stilwater.",
-    "ru": "Все верно, Джейн. В своей секретной лаборатории корпорация Ultor ставила бесчеловечные опыты над жителями Стилвотера."
+    "ru": "Все верно, Джейн. В секретной лаборатории Ultor\nставили бесчеловечные опыты над жителями Стилвотера."
   },
   {
     "index": 280,
@@ -2245,7 +2245,7 @@
     "slot": 3248,
     "offset": 31426,
     "source": "Oh absolutely.  I mean I have the bodies of people who were experimented on, as well as some of the chemicals that were used to do it.",
-    "ru": "Еще бы. У меня есть и тела подопытных, и образцы химикатов, которые на них испытывали."
+    "ru": "Конечно. У меня есть и тела подопытных,\nи образцы химикатов, которые на них испытывали."
   },
   {
     "index": 281,
@@ -2277,7 +2277,7 @@
     "slot": 3536,
     "offset": 31840,
     "source": "No.  Ultor was the one that was -",
-    "ru": "Нет, это Ultor..."
+    "ru": "Да нет же! Это Ultor..."
   },
   {
     "index": 285,
@@ -2285,7 +2285,7 @@
     "slot": 3156,
     "offset": 31912,
     "source": "Why did you do that?  I thought you were going to help us.",
-    "ru": "Зачем ты так? Ты же вроде хотела нам помочь."
+    "ru": "Зачем ты так? Ты же обещала нам помочь!"
   },
   {
     "index": 286,
@@ -2301,7 +2301,7 @@
     "slot": 2988,
     "offset": 32106,
     "source": "Don't worry...I will.",
-    "ru": "Не бойся... Успею."
+    "ru": "Не бойся. Успею."
   },
   {
     "index": 288,
@@ -2317,7 +2317,7 @@
     "slot": 1276,
     "offset": 32230,
     "source": "Did you miss the part about me not having a lot of time?  My names Tera, I'll meet you at Purgatory.",
-    "ru": "Повторить, что у меня мало времени? Меня зовут Тера. Встретимся в Purgatory."
+    "ru": "Повторить, что у меня мало времени?\nЯ Тера. Встретимся в Purgatory."
   },
   {
     "index": 290,
@@ -2333,7 +2333,7 @@
     "slot": 3200,
     "offset": 32526,
     "source": "Well I'd like you to find the damn things before a Masako team comes after me.\n3750",
-    "ru": "Откопай эти чертовы трупы, пока за мной не явились Масако!\n5100"
+    "ru": "Откопай эти чертовы трупы,\nпока за мной не явились Масако!\n5100"
   },
   {
     "index": 292,
@@ -2341,7 +2341,7 @@
     "slot": 3564,
     "offset": 32698,
     "source": "Does it matter?\n500",
-    "ru": "А важно?\n1400"
+    "ru": "А это важно?\n1400"
   },
   {
     "index": 293,
@@ -2349,7 +2349,7 @@
     "slot": 4536,
     "offset": 32742,
     "source": "I used to work for Ultor...\n1000",
-    "ru": "Работала в Ultor.\n1500"
+    "ru": "Я работала в Ultor.\n1500"
   },
   {
     "index": 294,
@@ -2357,7 +2357,7 @@
     "slot": 4116,
     "offset": 32812,
     "source": "I worked at the Pyramid as a microbiologist, you judgemental prick.\n3750",
-    "ru": "Микробиологом в \"Пирамиде\", мудак ты озабоченный.\n5100"
+    "ru": "Микробиологом в \"Пирамиде\".\nА ты сразу про шлюх, сука!\n5100"
   },
   {
     "index": 295,
@@ -2389,7 +2389,7 @@
     "slot": 2908,
     "offset": 33154,
     "source": "Ultor's been experimenting with nanites...the hope was to find a way to increase a miner's lung capacity.  When I saw what they were doing to volunteers I....\n8000",
-    "ru": "В Ultor испытывают наниты. Хотели увеличить объем легких у шахтеров. Но когда я увидела, что творят с добровольцами, я...\n10800"
+    "ru": "Наниты Ultor должны были увеличить объем легких у шахтеров.\nНо когда я увидела, что творят с добровольцами, я...\n10800"
   },
   {
     "index": 299,
@@ -2397,7 +2397,7 @@
     "slot": 4656,
     "offset": 33486,
     "source": "When you get 'em all, drop the bodies off at channel six.  Once the media runs this story, Ultor is finished.\n7500",
-    "ru": "Как соберешь все тела, сбрось их у Channel 6. Сюжет выйдет в эфир - и Ultor конец.\n10150"
+    "ru": "Как соберешь тела, сбрось их у Channel 6.\nВыйдет сюжет - и Ultor конец.\n10150"
   },
   {
     "index": 300,
@@ -2413,7 +2413,7 @@
     "slot": 4808,
     "offset": 33764,
     "source": "There's the chemical truck!\n800",
-    "ru": "Вон грузовик!\n1400"
+    "ru": "Вон наш грузовик!\n1400"
   },
   {
     "index": 302,
@@ -2421,7 +2421,7 @@
     "slot": 2652,
     "offset": 33832,
     "source": "Alright, get in the back and cover us...Ultor isn't going to like losing a shipment.",
-    "ru": "Лезь в кузов, прикрой нас. В Ultor вряд ли обрадуются пропаже целой партии."
+    "ru": "Лезь в кузов и прикрой нас.\nВ Ultor пропаже груза не обрадуются."
   },
   {
     "index": 303,
@@ -2429,7 +2429,7 @@
     "slot": 4552,
     "offset": 34006,
     "source": "Let's stash this thing at the airport until we get a hold of Jane.",
-    "ru": "Давай спрячем грузовик в аэропорту, пока не свяжемся с Джейн."
+    "ru": "Спрячем грузовик в аэропорту,\nпока не свяжемся с Джейн."
   },
   {
     "index": 304,
@@ -2437,7 +2437,7 @@
     "slot": 2688,
     "offset": 34144,
     "source": "We're almost there...just buy us a little more time...",
-    "ru": "Почти на месте... Выиграй нам еще пару секунд..."
+    "ru": "Мы почти на месте... Продержись еще чуть-чуть!"
   },
   {
     "index": 305,
@@ -2445,7 +2445,7 @@
     "slot": 2352,
     "offset": 34258,
     "source": "They sent the Scout Prototype?  Huh, wow...",
-    "ru": "Они прислали Scout Prototype? Ого..."
+    "ru": "Они прислали Scout Prototype? Вот это да..."
   },
   {
     "index": 306,
@@ -2453,7 +2453,7 @@
     "slot": 1724,
     "offset": 34350,
     "source": "It's Eric Gryphon's pet project...he wanted an ATV to scout for prime mining locations.\n5000",
-    "ru": "Любимая игрушка Эрика Грифона. Вездеход для разведки месторождений.\n6750"
+    "ru": "Любимая игрушка Эрика Грифона.\nВездеход для разведки месторождений.\n6750"
   },
   {
     "index": 307,
@@ -2469,7 +2469,7 @@
     "slot": 2036,
     "offset": 34646,
     "source": "Trust me, you wouldn't believe me if I told you.",
-    "ru": "Уж поверь, если скажу - ты не поверишь."
+    "ru": "Уж поверь, если скажу - не поверишь."
   },
   {
     "index": 309,
@@ -2517,7 +2517,7 @@
     "slot": 2540,
     "offset": 35018,
     "source": "You kiddin' me?  I'm not passing up a chance to hurt Ultor.  Whatchu got for me?",
-    "ru": "Шутишь? Да когда еще выпадет шанс так нагадить Ultor? Выкладывай."
+    "ru": "Шутишь? Да разве я упущу шанс\nнагадить Ultor? Выкладывай."
   },
   {
     "index": 315,
@@ -2533,7 +2533,7 @@
     "slot": 1932,
     "offset": 35300,
     "source": "Well why didn't you say so?",
-    "ru": "Так бы сразу и сказала!"
+    "ru": "Ну, с этого бы и начинать!"
   },
   {
     "index": 317,
@@ -2541,7 +2541,7 @@
     "slot": 1052,
     "offset": 35360,
     "source": "Nothing I couldn't handle.",
-    "ru": "Да ничего, живем."
+    "ru": "Да так, ерунда."
   },
   {
     "index": 318,
@@ -2557,7 +2557,7 @@
     "slot": 2308,
     "offset": 35448,
     "source": "You think she's gonna run it?  Channel Six didn't exactly go crazy over the Zombie Lin story.",
-    "ru": "Думаешь, пустит в эфир? На Channel 6 от сюжета про зомби Лин как-то не прыгали от счастья."
+    "ru": "Думаешь, пустит в эфир? На Channel 6\nот сюжета про зомби Лин были не в восторге."
   },
   {
     "index": 320,
@@ -2581,7 +2581,7 @@
     "slot": 1872,
     "offset": 35722,
     "source": "I'll see what I can do but we're gonna need some proof beyond a couple bodies.  You came to me with this whole thing, you got any other ideas?",
-    "ru": "Посмотрим, что можно сделать. Только пары трупов им явно мало. Ты же все это затеяла. Еще идеи есть?"
+    "ru": "Попробую. Но пары трупов им явно мало.\nЭто же твоя затея. Есть еще идеи?"
   },
   {
     "index": 323,
@@ -2637,7 +2637,7 @@
     "slot": 2576,
     "offset": 36324,
     "source": "I got shot at getting this shit for you, and now you're telling me you're nervous about being interviewed?",
-    "ru": "Мне из-за этой твоей хрени чуть башку не прострелили! А у тебя теперь, блядь, мандраж перед интервью?"
+    "ru": "Мне из-за этой твоей хрени чуть башку не прострелили!\nА у тебя теперь, блядь, мандраж перед интервью?"
   },
   {
     "index": 330,
@@ -2653,7 +2653,7 @@
     "slot": 1100,
     "offset": 36634,
     "source": "Did you see me on FUZZ?",
-    "ru": "Видела меня в FUZZ?"
+    "ru": "Помнишь меня в FUZZ?"
   },
   {
     "index": 332,
@@ -2685,7 +2685,7 @@
     "slot": 4652,
     "offset": 36834,
     "source": "How do you know about these bodies?\n1000",
-    "ru": "Про трупы откуда?\n1500"
+    "ru": "Ты откуда знаешь?\n1500"
   },
   {
     "index": 336,
@@ -2701,7 +2701,7 @@
     "slot": 3056,
     "offset": 37058,
     "source": "How?  I didn't think Dane had girls like you on retainer.\n2500",
-    "ru": "Кем? У Дейна и девки в штате?\n3500"
+    "ru": "Кем? У Дейна и девочки по вызову в штате?\n3500"
   },
   {
     "index": 338,
@@ -2733,7 +2733,7 @@
     "slot": 1760,
     "offset": 37292,
     "source": "What the hell did you do to these people?\n1500",
-    "ru": "Что ты, блядь, натворила?\n2200"
+    "ru": "Что вы с ними сделали, бля?!\n2200"
   },
   {
     "index": 342,
@@ -2741,7 +2741,7 @@
     "slot": 1500,
     "offset": 37390,
     "source": "What was left of him...\n1000",
-    "ru": "Его останки...\n1500"
+    "ru": "То, что осталось...\n1500"
   },
   {
     "index": 343,
@@ -2757,7 +2757,7 @@
     "slot": 3196,
     "offset": 37494,
     "source": "Aight Tera, I almost got all the bodies, what the hell do you want me to do with them?",
-    "ru": "Так, Тера, у меня почти полный кузов трупов. Куда мне их теперь, на хрен, девать?"
+    "ru": "Так, Тера, трупы почти все у меня.\nКуда их, мать твою, девать?"
   },
   {
     "index": 345,
@@ -2765,7 +2765,7 @@
     "slot": 4848,
     "offset": 37672,
     "source": "I don't know if Jane'll be wild about dumping bodies on her front step.",
-    "ru": "Сомневаюсь, что Джейн обрадуется горе трупов у себя на пороге."
+    "ru": "Вряд ли Джейн обрадуется горе трупов на пороге."
   },
   {
     "index": 346,
@@ -2797,7 +2797,7 @@
     "slot": 4952,
     "offset": 38068,
     "source": "Why does a mining vehicle need a goddamn turret?\n2000",
-    "ru": "На хрена шахтерам турель?!\n2800"
+    "ru": "На кой хрен шахтерам турель?!\n2800"
   },
   {
     "index": 350,
@@ -2813,7 +2813,7 @@
     "slot": 2804,
     "offset": 38284,
     "source": "The hell are you doing?\n750",
-    "ru": "Ты че, бля?!\n1400"
+    "ru": "Ты че, блядь?!\n1400"
   },
   {
     "index": 352,
@@ -2829,7 +2829,7 @@
     "slot": 1172,
     "offset": 38498,
     "source": "You'll be fine.  Can't you just imagine people in their underwear?",
-    "ru": "Да все пройдет гладко. Представь, что все вокруг в одних трусах."
+    "ru": "Да все пройдет нормально.\nПредставь их всех в одних трусах."
   },
   {
     "index": 354,
@@ -2845,7 +2845,7 @@
     "slot": 4280,
     "offset": 38704,
     "source": "Wait here Tera, I'm going to check to make sure no one's comin'...\n2000",
-    "ru": "Жди, Тера. Гляну, нет ли хвоста.\n2800"
+    "ru": "Жди тут, Тера. Гляну, нет ли хвоста.\n2800"
   },
   {
     "index": 356,
@@ -2853,7 +2853,7 @@
     "slot": 3560,
     "offset": 38852,
     "source": "Hold up, Jane's calling...\n1000",
-    "ru": "Джейн звонит...\n1500"
+    "ru": "Стой. Джейн звонит.\n1500"
   },
   {
     "index": 357,
@@ -2861,7 +2861,7 @@
     "slot": 3192,
     "offset": 38920,
     "source": "Aight, we'll be here.\n500",
-    "ru": "Ждем.\n1400"
+    "ru": "Ладно, ждем.\n1400"
   },
   {
     "index": 358,
@@ -2869,7 +2869,7 @@
     "slot": 2264,
     "offset": 38976,
     "source": "Stay close to me Tera, looks like Ultor wants to shut you up bad...",
-    "ru": "Тера, не отходи. В Ultor просто мечтают заткнуть тебе рот."
+    "ru": "Тера, держись поближе ко мне.\nВ Ultor мечтают заткнуть тебе рот."
   },
   {
     "index": 359,
@@ -2877,7 +2877,7 @@
     "slot": 1928,
     "offset": 39116,
     "source": "We can hold out here, had the Saints stash some supplies in case shit went bad...\n4000",
-    "ru": "Отобьемся. У Святых тут заначка на случай полного пиздеца.\n5400"
+    "ru": "Отобьемся. У Святых тут заначка\nна случай полного пиздеца.\n5400"
   },
   {
     "index": 360,
@@ -2893,7 +2893,7 @@
     "slot": 3152,
     "offset": 39340,
     "source": "Corporate greed stories are a dime a dozen, I want something more...a whistleblower endangering their lives for justice.  That's how you get ratings.",
-    "ru": "Сюжетов про жадные корпорации пруд пруди. А вот сотрудница рискует жизнью, чтобы вывести их на чистую воду... Вот это рейтинги!"
+    "ru": "Жадные корпорации? Таких сюжетов пруд пруди.\nА тут ради правды рискуют жизнью. Вот это рейтинги!"
   },
   {
     "index": 362,
@@ -2901,7 +2901,7 @@
     "slot": 3528,
     "offset": 39644,
     "source": "Then I'm not running your story.",
-    "ru": "Тогда в эфир вы не попадете."
+    "ru": "Тогда сюжета не будет."
   },
   {
     "index": 363,
@@ -2909,7 +2909,7 @@
     "slot": 3020,
     "offset": 39714,
     "source": "This is Jane Valderama, reporting live with Tera; a woman who claims our city is in danger.",
-    "ru": "В прямом эфире Джейн Вальдерама. Со мной Тера. Она утверждает, что наш город в опасности."
+    "ru": "В прямом эфире Джейн Вальдерама. Со мной Тера.\nОна утверждает, что наш город в опасности."
   },
   {
     "index": 364,
@@ -2917,7 +2917,7 @@
     "slot": 4712,
     "offset": 39902,
     "source": "Those are some strong allegations; I'm assuming you have proof.",
-    "ru": "Это серьезное обвинение. У вас, я полагаю, есть доказательства?"
+    "ru": "Это серьезное обвинение.\nНадеюсь, у вас есть доказательства?"
   },
   {
     "index": 365,
@@ -2933,7 +2933,7 @@
     "slot": 3412,
     "offset": 40124,
     "source": "So these were the acts of a crazed individual?",
-    "ru": "То есть это дело рук одной сумасшедшей?"
+    "ru": "То есть все это дело рук одной сумасшедшей?"
   },
   {
     "index": 367,
@@ -2949,7 +2949,7 @@
     "slot": 4024,
     "offset": 40320,
     "source": "So you admit that you perverted science to serve your own twisted desires?",
-    "ru": "Признаете, что извратили науку в угоду своим больным фантазиям?"
+    "ru": "Так вы признаете, что извратили науку\nв угоду своим больным фантазиям?"
   },
   {
     "index": 369,
@@ -2957,7 +2957,7 @@
     "slot": 4692,
     "offset": 40474,
     "source": "It's an all too familiar tale.  A beautiful woman takes a job at a multi-billion dollar global corporation hoping to fulfill her dreams of microbiology; only to find herself disgusted at her failure to ascend the corporate ladder and turns to mad science in order to blackmail her employer.  I'm Jane Valderama, Channel Six news. ",
-    "ru": "До боли знакомая история. Красавица мечтает стать микробиологом. Ее берет на работу международная корпорация с миллиардными оборотами. Но повышения все нет. И вот, озлобившись, она ставит чудовищные опыты, чтобы шантажировать работодателя. Джейн Вальдерама, новости Channel 6. "
+    "ru": "До боли знакомая история. Красавица мечтает о карьере микробиолога и устраивается в корпорацию с миллиардными оборотами.\nНо повышения нет. Озлобившись, она ставит жуткие опыты, чтобы шантажировать начальство. Джейн Вальдерама, новости Channel 6. "
   },
   {
     "index": 370,
@@ -2973,7 +2973,7 @@
     "slot": 4444,
     "offset": 41248,
     "source": "I just made the Saints a lot of money.  Listen honey, Ultor was going to bury this story anyway at least this way we got a little something out of it.  Ultor isn't going away, you'll have plenty of time to plot your little revenge scheme.",
-    "ru": "Я только что принесла Святым кучу денег. Пойми, милая, в Ultor все равно замяли бы эту историю. А так и нам кое-что перепало. Ultor никуда не денется. Уж на твой коварный план мести времени хватит."
+    "ru": "Благодаря мне Святые при деньгах. В Ultor бы все замяли.\nМилая, Ultor никуда не денется. Отомстить еще успеешь."
   },
   {
     "index": 372,
@@ -2981,7 +2981,7 @@
     "slot": 2304,
     "offset": 41730,
     "source": "Listen, I'm running behind.  Just wait for me on the slopes below Mount Claflin; I'll be there soon.\n5000",
-    "ru": "Я опаздываю. Жди внизу, на склоне горы Клафлин. Я скоро.\n6750"
+    "ru": "Я задерживаюсь. Жди меня на склоне\nу подножия горы Клафлин. Я скоро.\n6750"
   },
   {
     "index": 373,
@@ -2989,7 +2989,7 @@
     "slot": 2508,
     "offset": 41946,
     "source": "My crew is already waiting for you, find their truck and I'll meet you there.",
-    "ru": "Моя группа уже на месте. Найди их фургон, там и встретимся."
+    "ru": "Мои ребята уже на месте.\nНайди их фургон, там и встретимся."
   },
   {
     "index": 374,
@@ -2997,7 +2997,7 @@
     "slot": 2204,
     "offset": 42106,
     "source": "The Co-op Competitive Mode for missions is now available. You can turn it on in the co-op menu in options screen.",
-    "ru": "Теперь в миссиях можно соревноваться с напарником. Включите соперничество в настройках совместной игры."
+    "ru": "Теперь в миссиях можно соревноваться с напарником. Включите режим соперничества в настройках совместной игры."
   },
   {
     "index": 375,
@@ -3165,7 +3165,7 @@
     "slot": 2132,
     "offset": 43878,
     "source": "A player without matching downloadable content has joined or left the game. You may only select maps available to all players in the game. Your map list has been updated. ",
-    "ru": "Игрок с другим набором дополнений вошел в игру или вышел из нее. Список карт обновлен. Выбрать можно только карту, которая есть у всех. "
+    "ru": "Игрок с другим набором дополнений вошел в игру или вышел из нее. Список карт обновлен. Доступны только карты, которые есть у всех. "
   },
   {
     "index": 396,
@@ -3173,7 +3173,7 @@
     "slot": 1996,
     "offset": 44226,
     "source": "New downloadable vehicles have been added to your garage.",
-    "ru": "В ваш гараж добавлен новый транспорт из дополнения."
+    "ru": "В гараже появился новый транспорт из дополнения."
   },
   {
     "index": 397,
@@ -3181,7 +3181,7 @@
     "slot": 1404,
     "offset": 44346,
     "source": "New downloadable items have been added to Stilwater stores and the plastic surgeon.  Look for the arrow icon next to item names.",
-    "ru": "Загляните в магазины Стилвотера и к пластическому хирургу. Новинки из дополнения отмечены стрелкой."
+    "ru": "В магазинах Стилвотера и у пластического хирурга появились новинки из дополнения. Ищите стрелку рядом с названием."
   },
   {
     "index": 398,
@@ -3229,7 +3229,7 @@
     "slot": 2060,
     "offset": 44888,
     "source": "The news van was destroyed",
-    "ru": "Фургон прессы уничтожен"
+    "ru": "Телефургон уничтожен"
   },
   {
     "index": 404,
@@ -3237,7 +3237,7 @@
     "slot": 4824,
     "offset": 44946,
     "source": "You kiddin' me?  I'm not passing up a chance to hurt Ultor.  Whatchu got for me?",
-    "ru": "Шутишь? Да когда еще выпадет шанс так нагадить Ultor? Выкладывай."
+    "ru": "Шутишь? Да разве я упущу шанс\nнагадить Ultor? Выкладывай."
   },
   {
     "index": 405,
@@ -3253,7 +3253,7 @@
     "slot": 3524,
     "offset": 45228,
     "source": "Well why didn't you say so?",
-    "ru": "Так бы сразу и сказала!"
+    "ru": "Ну, с этого бы и начинать!"
   },
   {
     "index": 407,
@@ -3261,7 +3261,7 @@
     "slot": 3488,
     "offset": 45288,
     "source": "Nothing I couldn't handle.",
-    "ru": "Да ничего, живем."
+    "ru": "Да так, ерунда."
   },
   {
     "index": 408,
@@ -3277,7 +3277,7 @@
     "slot": 4076,
     "offset": 45376,
     "source": "You think she's gonna run it?  Channel Six didn't exactly go crazy over the Zombie Lin story.",
-    "ru": "Думаешь, пустит в эфир? На Channel 6 от сюжета про зомби Лин как-то не прыгали от счастья."
+    "ru": "Думаешь, пустит в эфир? На Channel 6\nот сюжета про зомби Лин были не в восторге."
   },
   {
     "index": 410,
@@ -3301,7 +3301,7 @@
     "slot": 3624,
     "offset": 45650,
     "source": "I'll see what I can do but we're gonna need some proof beyond a couple bodies.  You came to me with this whole thing, you got any other ideas?",
-    "ru": "Посмотрим, что можно сделать. Только пары трупов им явно мало. Ты же все это затеяла. Еще идеи есть?"
+    "ru": "Попробую. Но пары трупов им явно мало.\nЭто же твоя затея. Есть еще идеи?"
   },
   {
     "index": 413,
@@ -3357,7 +3357,7 @@
     "slot": 4804,
     "offset": 46252,
     "source": "I got shot at getting this shit for you, and you're telling me you're nervous about being interviewed?",
-    "ru": "Мне из-за этой твоей хрени чуть башку не прострелили! А у тебя, блядь, мандраж перед интервью?"
+    "ru": "Мне из-за этой твоей хрени чуть башку не прострелили!\nА у тебя, блядь, мандраж перед интервью?"
   },
   {
     "index": 420,
@@ -3373,7 +3373,7 @@
     "slot": 3456,
     "offset": 46554,
     "source": "Did you see me on FUZZ?",
-    "ru": "Видела меня в FUZZ?"
+    "ru": "Помнишь меня в FUZZ?"
   },
   {
     "index": 422,
@@ -3405,7 +3405,7 @@
     "slot": 1868,
     "offset": 46754,
     "source": "How do you know about these bodies?\n1000",
-    "ru": "Про трупы откуда?\n1500"
+    "ru": "Ты откуда знаешь?\n1500"
   },
   {
     "index": 426,
@@ -3421,7 +3421,7 @@
     "slot": 2200,
     "offset": 46978,
     "source": "How?  I didn't think Dane had girls like you on retainer.\n2500",
-    "ru": "Кем? У Дейна и девки в штате?\n3500"
+    "ru": "Кем? У Дейна и девочки по вызову в штате?\n3500"
   },
   {
     "index": 428,
@@ -3453,7 +3453,7 @@
     "slot": 4532,
     "offset": 47212,
     "source": "What the hell did you do to these people?\n1500",
-    "ru": "Что ты, блядь, натворила?\n2200"
+    "ru": "Что вы с ними сделали, бля?!\n2200"
   },
   {
     "index": 432,
@@ -3461,7 +3461,7 @@
     "slot": 4112,
     "offset": 47310,
     "source": "What was left of him...\n1000",
-    "ru": "Его останки...\n1500"
+    "ru": "То, что осталось...\n1500"
   },
   {
     "index": 433,
@@ -3477,7 +3477,7 @@
     "slot": 2344,
     "offset": 47414,
     "source": "Aight Tera, I almost got all the bodies, what the hell do you want me to do with them?",
-    "ru": "Так, Тера, у меня почти полный кузов трупов. Куда мне их теперь, на хрен, девать?"
+    "ru": "Так, Тера, трупы почти все у меня.\nКуда их, мать твою, девать?"
   },
   {
     "index": 435,
@@ -3485,7 +3485,7 @@
     "slot": 1716,
     "offset": 47592,
     "source": "I don't know if Jane'll be wild about dumping bodies on her front step.",
-    "ru": "Сомневаюсь, что Джейн обрадуется горе трупов у себя на пороге."
+    "ru": "Вряд ли Джейн обрадуется горе трупов на пороге."
   },
   {
     "index": 436,
@@ -3517,7 +3517,7 @@
     "slot": 2460,
     "offset": 47988,
     "source": "Why does a mining vehicle need a goddamn turret?\n2000",
-    "ru": "На хрена шахтерам турель?!\n2800"
+    "ru": "На кой хрен шахтерам турель?!\n2800"
   },
   {
     "index": 440,
@@ -3533,7 +3533,7 @@
     "slot": 3120,
     "offset": 48204,
     "source": "The hell are you doing?\n750",
-    "ru": "Ты че, бля?!\n1400"
+    "ru": "Ты че, блядь?!\n1400"
   },
   {
     "index": 442,
@@ -3549,7 +3549,7 @@
     "slot": 4232,
     "offset": 48418,
     "source": "You'll be fine.  Can't you just imagine people in their underwear?",
-    "ru": "Да все пройдет гладко. Представь, что все вокруг в одних трусах."
+    "ru": "Да все пройдет нормально.\nПредставь их всех в одних трусах."
   },
   {
     "index": 444,
@@ -3565,7 +3565,7 @@
     "slot": 4072,
     "offset": 48624,
     "source": "Wait here Tera, I'm going to check to make sure no one's comin'...\n2000",
-    "ru": "Жди, Тера. Гляну, нет ли хвоста.\n2800"
+    "ru": "Жди тут, Тера. Гляну, нет ли хвоста.\n2800"
   },
   {
     "index": 446,
@@ -3573,7 +3573,7 @@
     "slot": 3764,
     "offset": 48772,
     "source": "Hold up, Jane's calling...\n1000",
-    "ru": "Джейн звонит...\n1500"
+    "ru": "Стой. Джейн звонит.\n1500"
   },
   {
     "index": 447,
@@ -3581,7 +3581,7 @@
     "slot": 3484,
     "offset": 48840,
     "source": "Aight, we'll be here.\n500",
-    "ru": "Ждем.\n1400"
+    "ru": "Ладно, ждем.\n1400"
   },
   {
     "index": 448,
@@ -3589,7 +3589,7 @@
     "slot": 2980,
     "offset": 48896,
     "source": "Stay close to me Tera, looks like Ultor wants to shut you up bad...",
-    "ru": "Тера, не отходи. В Ultor просто мечтают заткнуть тебе рот."
+    "ru": "Тера, держись поближе ко мне.\nВ Ultor мечтают заткнуть тебе рот."
   },
   {
     "index": 449,
@@ -3597,7 +3597,7 @@
     "slot": 4276,
     "offset": 49036,
     "source": "We can hold out here, had the Saints stash some supplies in case shit went bad...\n4000",
-    "ru": "Отобьемся. У Святых тут заначка на случай полного пиздеца.\n5400"
+    "ru": "Отобьемся. У Святых тут заначка\nна случай полного пиздеца.\n5400"
   },
   {
     "index": 450,
@@ -3605,7 +3605,7 @@
     "slot": 2676,
     "offset": 49214,
     "source": "You kiddin' me?  I'm not passing up a chance to hurt Ultor.  Whatchu got for me?",
-    "ru": "Шутишь? Да когда еще выпадет шанс так нагадить Ultor? Выкладывай."
+    "ru": "Шутишь? Да разве я упущу шанс\nнагадить Ultor? Выкладывай."
   },
   {
     "index": 451,
@@ -3621,7 +3621,7 @@
     "slot": 1616,
     "offset": 49496,
     "source": "Well why didn't you say so?",
-    "ru": "Так бы сразу и сказала!"
+    "ru": "Ну, с этого бы и начинать!"
   },
   {
     "index": 453,
@@ -3629,7 +3629,7 @@
     "slot": 1372,
     "offset": 49556,
     "source": "Nothing I couldn't handle.",
-    "ru": "Да ничего, живем."
+    "ru": "Да так, ерунда."
   },
   {
     "index": 454,
@@ -3645,7 +3645,7 @@
     "slot": 2164,
     "offset": 49644,
     "source": "You think she's gonna run it?  Channel Six didn't exactly go crazy over the Zombie Lin story.",
-    "ru": "Думаешь, пустит в эфир? На Channel 6 от сюжета про зомби Лин как-то не прыгали от счастья."
+    "ru": "Думаешь, пустит в эфир? На Channel 6\nот сюжета про зомби Лин были не в восторге."
   },
   {
     "index": 456,
@@ -3669,7 +3669,7 @@
     "slot": 1712,
     "offset": 49918,
     "source": "I'll see what I can do but we're gonna need some proof beyond a couple bodies.  You came to me with this whole thing, you got any other ideas?",
-    "ru": "Посмотрим, что можно сделать. Только пары трупов им явно мало. Ты же все это затеяла. Еще идеи есть?"
+    "ru": "Попробую. Но пары трупов им явно мало.\nЭто же твоя затея. Есть еще идеи?"
   },
   {
     "index": 459,
@@ -3725,7 +3725,7 @@
     "slot": 2896,
     "offset": 50520,
     "source": "I got shot at getting this shit for you, and you're telling me you're nervous about being interviewed?",
-    "ru": "Мне из-за этой твоей хрени чуть башку не прострелили! А у тебя, блядь, мандраж перед интервью?"
+    "ru": "Мне из-за этой твоей хрени чуть башку не прострелили!\nА у тебя, блядь, мандраж перед интервью?"
   },
   {
     "index": 466,
@@ -3741,7 +3741,7 @@
     "slot": 1320,
     "offset": 50822,
     "source": "Did you see me on FUZZ?",
-    "ru": "Видела меня в FUZZ?"
+    "ru": "Помнишь меня в FUZZ?"
   },
   {
     "index": 468,
@@ -3773,7 +3773,7 @@
     "slot": 4340,
     "offset": 51022,
     "source": "How do you know about these bodies?\n1000",
-    "ru": "Про трупы откуда?\n1500"
+    "ru": "Ты откуда знаешь?\n1500"
   },
   {
     "index": 472,
@@ -3789,7 +3789,7 @@
     "slot": 3732,
     "offset": 51246,
     "source": "How?  I didn't think Dane had girls like you on retainer.\n2500",
-    "ru": "Кем? У Дейна и девки в штате?\n3500"
+    "ru": "Кем? У Дейна и девочки по вызову в штате?\n3500"
   },
   {
     "index": 474,
@@ -3821,7 +3821,7 @@
     "slot": 1168,
     "offset": 51480,
     "source": "What the hell did you do to these people?\n1500",
-    "ru": "Что ты, блядь, натворила?\n2200"
+    "ru": "Что вы с ними сделали, бля?!\n2200"
   },
   {
     "index": 478,
@@ -3829,7 +3829,7 @@
     "slot": 1664,
     "offset": 51578,
     "source": "What was left of him...\n1000",
-    "ru": "Его останки...\n1500"
+    "ru": "То, что осталось...\n1500"
   },
   {
     "index": 479,
@@ -3845,7 +3845,7 @@
     "slot": 3880,
     "offset": 51682,
     "source": "Aight Tera, I almost got all the bodies, what the hell do you want me to do with them?",
-    "ru": "Так, Тера, у меня почти полный кузов трупов. Куда мне их теперь, на хрен, девать?"
+    "ru": "Так, Тера, трупы почти все у меня.\nКуда их, мать твою, девать?"
   },
   {
     "index": 481,
@@ -3853,7 +3853,7 @@
     "slot": 4160,
     "offset": 51860,
     "source": "I don't know if Jane'll be wild about dumping bodies on her front step.",
-    "ru": "Сомневаюсь, что Джейн обрадуется горе трупов у себя на пороге."
+    "ru": "Вряд ли Джейн обрадуется горе трупов на пороге."
   },
   {
     "index": 482,
@@ -3885,7 +3885,7 @@
     "slot": 4588,
     "offset": 52256,
     "source": "Why does a mining vehicle need a goddamn turret?\n2000",
-    "ru": "На хрена шахтерам турель?!\n2800"
+    "ru": "На кой хрен шахтерам турель?!\n2800"
   },
   {
     "index": 486,
@@ -3901,7 +3901,7 @@
     "slot": 2568,
     "offset": 52472,
     "source": "The hell are you doing?\n750",
-    "ru": "Ты че, бля?!\n1400"
+    "ru": "Ты че, блядь?!\n1400"
   },
   {
     "index": 488,
@@ -3917,7 +3917,7 @@
     "slot": 1752,
     "offset": 52686,
     "source": "You'll be fine.  Can't you just imagine people in their underwear?",
-    "ru": "Да все пройдет гладко. Представь, что все вокруг в одних трусах."
+    "ru": "Да все пройдет нормально.\nПредставь их всех в одних трусах."
   },
   {
     "index": 490,
@@ -3933,7 +3933,7 @@
     "slot": 2740,
     "offset": 52892,
     "source": "Wait here Tera, I'm going to check to make sure no one's comin'...\n2000",
-    "ru": "Жди, Тера. Гляну, нет ли хвоста.\n2800"
+    "ru": "Жди тут, Тера. Гляну, нет ли хвоста.\n2800"
   },
   {
     "index": 492,
@@ -3941,7 +3941,7 @@
     "slot": 1048,
     "offset": 53040,
     "source": "Hold up, Jane's calling...\n1000",
-    "ru": "Джейн звонит...\n1500"
+    "ru": "Стой. Джейн звонит.\n1500"
   },
   {
     "index": 493,
@@ -3949,7 +3949,7 @@
     "slot": 1684,
     "offset": 53108,
     "source": "Aight, we'll be here.\n500",
-    "ru": "Ждем.\n1400"
+    "ru": "Ладно, ждем.\n1400"
   },
   {
     "index": 494,
@@ -3957,7 +3957,7 @@
     "slot": 2456,
     "offset": 53164,
     "source": "Stay close to me Tera, looks like Ultor wants to shut you up bad...",
-    "ru": "Тера, не отходи. В Ultor просто мечтают заткнуть тебе рот."
+    "ru": "Тера, держись поближе ко мне.\nВ Ultor мечтают заткнуть тебе рот."
   },
   {
     "index": 495,
@@ -3965,7 +3965,7 @@
     "slot": 2412,
     "offset": 53304,
     "source": "We can hold out here, had the Saints stash some supplies in case shit went bad...",
-    "ru": "Отобьемся. У Святых тут заначка на случай полного пиздеца."
+    "ru": "Отобьемся. У Святых тут заначка\nна случай полного пиздеца."
   },
   {
     "index": 496,
@@ -3973,7 +3973,7 @@
     "slot": 4708,
     "offset": 53472,
     "source": "You kiddin' me?  I'm not passing up a chance to hurt Ultor.  Whatchu got for me?",
-    "ru": "Шутишь? Да когда еще выпадет шанс так нагадить Ultor? Выкладывай."
+    "ru": "Шутишь? Да разве я упущу шанс\nнагадить Ultor? Выкладывай."
   },
   {
     "index": 497,
@@ -3989,7 +3989,7 @@
     "slot": 3648,
     "offset": 53754,
     "source": "Well why didn't you say so?",
-    "ru": "Так бы сразу и сказала!"
+    "ru": "Ну, с этого бы и начинать!"
   },
   {
     "index": 499,
@@ -3997,7 +3997,7 @@
     "slot": 3336,
     "offset": 53814,
     "source": "Nothing I couldn't handle.",
-    "ru": "Да ничего, живем."
+    "ru": "Да так, ерунда."
   },
   {
     "index": 500,
@@ -4013,7 +4013,7 @@
     "slot": 4184,
     "offset": 53902,
     "source": "You think she's gonna run it?  Channel Six didn't exactly go crazy over the Zombie Lin story.",
-    "ru": "Думаешь, пустит в эфир? На Channel 6 от сюжета про зомби Лин как-то не прыгали от счастья."
+    "ru": "Думаешь, пустит в эфир? На Channel 6\nот сюжета про зомби Лин были не в восторге."
   },
   {
     "index": 502,
@@ -4037,7 +4037,7 @@
     "slot": 3696,
     "offset": 54176,
     "source": "I'll see what I can do but we're gonna need some proof beyond a couple bodies.  You came to me with this whole thing, you got any other ideas?",
-    "ru": "Посмотрим, что можно сделать. Только пары трупов им явно мало. Ты же все это затеяла. Еще идеи есть?"
+    "ru": "Попробую. Но пары трупов им явно мало.\nЭто же твоя затея. Есть еще идеи?"
   },
   {
     "index": 505,
@@ -4093,7 +4093,7 @@
     "slot": 4940,
     "offset": 54778,
     "source": "I got shot at getting this shit for you, and you're telling me you're nervous about being interviewed?",
-    "ru": "Мне из-за этой твоей хрени чуть башку не прострелили! А у тебя, блядь, мандраж перед интервью?"
+    "ru": "Мне из-за этой твоей хрени чуть башку не прострелили!\nА у тебя, блядь, мандраж перед интервью?"
   },
   {
     "index": 512,
@@ -4109,7 +4109,7 @@
     "slot": 3296,
     "offset": 55080,
     "source": "Did you see me on FUZZ?",
-    "ru": "Видела меня в FUZZ?"
+    "ru": "Помнишь меня в FUZZ?"
   },
   {
     "index": 514,
@@ -4141,7 +4141,7 @@
     "slot": 4792,
     "offset": 55280,
     "source": "How do you know about these bodies?\n1000",
-    "ru": "Про трупы откуда?\n1500"
+    "ru": "Ты откуда знаешь?\n1500"
   },
   {
     "index": 518,
@@ -4157,7 +4157,7 @@
     "slot": 3444,
     "offset": 55504,
     "source": "How?  I didn't think Dane had girls like you on retainer.\n2500",
-    "ru": "Кем? У Дейна и девки в штате?\n3500"
+    "ru": "Кем? У Дейна и девочки по вызову в штате?\n3500"
   },
   {
     "index": 520,
@@ -4189,7 +4189,7 @@
     "slot": 1660,
     "offset": 55738,
     "source": "What the hell did you do to these people?\n1500",
-    "ru": "Что ты, блядь, натворила?\n2200"
+    "ru": "Что вы с ними сделали, бля?!\n2200"
   },
   {
     "index": 524,
@@ -4197,7 +4197,7 @@
     "slot": 1164,
     "offset": 55836,
     "source": "What was left of him...\n1000",
-    "ru": "Его останки...\n1500"
+    "ru": "То, что осталось...\n1500"
   },
   {
     "index": 525,
@@ -4213,7 +4213,7 @@
     "slot": 3292,
     "offset": 55940,
     "source": "Aight Tera, I almost got all the bodies, what the hell do you want me to do with them?",
-    "ru": "Так, Тера, у меня почти полный кузов трупов. Куда мне их теперь, на хрен, девать?"
+    "ru": "Так, Тера, трупы почти все у меня.\nКуда их, мать твою, девать?"
   },
   {
     "index": 527,
@@ -4221,7 +4221,7 @@
     "slot": 4432,
     "offset": 56118,
     "source": "I don't know if Jane'll be wild about dumping bodies on her front step.",
-    "ru": "Сомневаюсь, что Джейн обрадуется горе трупов у себя на пороге."
+    "ru": "Вряд ли Джейн обрадуется горе трупов на пороге."
   },
   {
     "index": 528,
@@ -4253,7 +4253,7 @@
     "slot": 2564,
     "offset": 56514,
     "source": "Why does a mining vehicle need a goddamn turret?\n2000",
-    "ru": "На хрена шахтерам турель?!\n2800"
+    "ru": "На кой хрен шахтерам турель?!\n2800"
   },
   {
     "index": 532,
@@ -4269,7 +4269,7 @@
     "slot": 2020,
     "offset": 56730,
     "source": "The hell are you doing?\n750",
-    "ru": "Ты че, бля?!\n1400"
+    "ru": "Ты че, блядь?!\n1400"
   },
   {
     "index": 534,
@@ -4285,7 +4285,7 @@
     "slot": 1488,
     "offset": 56944,
     "source": "You'll be fine.  Can't you just imagine people in their underwear?",
-    "ru": "Да все пройдет гладко. Представь, что все вокруг в одних трусах."
+    "ru": "Да все пройдет нормально.\nПредставь их всех в одних трусах."
   },
   {
     "index": 536,
@@ -4301,7 +4301,7 @@
     "slot": 4900,
     "offset": 57150,
     "source": "Wait here Tera, I'm going to check to make sure no one's comin'...\n2000",
-    "ru": "Жди, Тера. Гляну, нет ли хвоста.\n2800"
+    "ru": "Жди тут, Тера. Гляну, нет ли хвоста.\n2800"
   },
   {
     "index": 538,
@@ -4309,7 +4309,7 @@
     "slot": 3092,
     "offset": 57298,
     "source": "Hold up, Jane's calling...\n1000",
-    "ru": "Джейн звонит...\n1500"
+    "ru": "Стой. Джейн звонит.\n1500"
   },
   {
     "index": 539,
@@ -4317,7 +4317,7 @@
     "slot": 3588,
     "offset": 57366,
     "source": "Aight, we'll be here.\n500",
-    "ru": "Ждем.\n1400"
+    "ru": "Ладно, ждем.\n1400"
   },
   {
     "index": 540,
@@ -4325,7 +4325,7 @@
     "slot": 2120,
     "offset": 57422,
     "source": "Stay close to me Tera, looks like Ultor wants to shut you up bad...",
-    "ru": "Тера, не отходи. В Ultor просто мечтают заткнуть тебе рот."
+    "ru": "Тера, держись поближе ко мне.\nВ Ultor мечтают заткнуть тебе рот."
   },
   {
     "index": 541,
@@ -4333,7 +4333,7 @@
     "slot": 2968,
     "offset": 57562,
     "source": "We can hold out here, had the Saints stash some supplies in case shit went bad...\n4000",
-    "ru": "Отобьемся. У Святых тут заначка на случай полного пиздеца.\n5400"
+    "ru": "Отобьемся. У Святых тут заначка\nна случай полного пиздеца.\n5400"
   },
   {
     "index": 542,
@@ -4341,7 +4341,7 @@
     "slot": 2800,
     "offset": 57740,
     "source": "You kiddin' me?  I'm not passing up a chance to hurt Ultor.  Whatchu got for me?",
-    "ru": "Шутишь? Да когда еще выпадет шанс так нагадить Ultor? Выкладывай."
+    "ru": "Шутишь? Да разве я упущу шанс\nнагадить Ultor? Выкладывай."
   },
   {
     "index": 543,
@@ -4357,7 +4357,7 @@
     "slot": 1532,
     "offset": 58022,
     "source": "Well why didn't you say so?",
-    "ru": "Так бы сразу и сказала!"
+    "ru": "Ну, с этого бы и начинать!"
   },
   {
     "index": 545,
@@ -4365,7 +4365,7 @@
     "slot": 1516,
     "offset": 58082,
     "source": "Nothing I couldn't handle.",
-    "ru": "Да ничего, живем."
+    "ru": "Да так, ерунда."
   },
   {
     "index": 546,
@@ -4381,7 +4381,7 @@
     "slot": 2056,
     "offset": 58170,
     "source": "You think she's gonna run it?  Channel Six didn't exactly go crazy over the Zombie Lin story.",
-    "ru": "Думаешь, пустит в эфир? На Channel 6 от сюжета про зомби Лин как-то не прыгали от счастья."
+    "ru": "Думаешь, пустит в эфир? На Channel 6\nот сюжета про зомби Лин были не в восторге."
   },
   {
     "index": 548,
@@ -4405,7 +4405,7 @@
     "slot": 1592,
     "offset": 58444,
     "source": "I'll see what I can do but we're gonna need some proof beyond a couple bodies.  You came to me with this whole thing, you got any other ideas?",
-    "ru": "Посмотрим, что можно сделать. Только пары трупов им явно мало. Ты же все это затеяла. Еще идеи есть?"
+    "ru": "Попробую. Но пары трупов им явно мало.\nЭто же твоя затея. Есть еще идеи?"
   },
   {
     "index": 551,
@@ -4461,7 +4461,7 @@
     "slot": 2780,
     "offset": 59046,
     "source": "I got shot at getting this shit for you, and you're telling me you're nervous about being interviewed?",
-    "ru": "Мне из-за этой твоей хрени чуть башку не прострелили! А у тебя, блядь, мандраж перед интервью?"
+    "ru": "Мне из-за этой твоей хрени чуть башку не прострелили!\nА у тебя, блядь, мандраж перед интервью?"
   },
   {
     "index": 558,
@@ -4477,7 +4477,7 @@
     "slot": 1484,
     "offset": 59348,
     "source": "Did you see me on FUZZ?",
-    "ru": "Видела меня в FUZZ?"
+    "ru": "Помнишь меня в FUZZ?"
   },
   {
     "index": 560,
@@ -4509,7 +4509,7 @@
     "slot": 1316,
     "offset": 59548,
     "source": "How do you know about these bodies?\n1000",
-    "ru": "Про трупы откуда?\n1500"
+    "ru": "Ты откуда знаешь?\n1500"
   },
   {
     "index": 564,
@@ -4525,7 +4525,7 @@
     "slot": 2888,
     "offset": 59772,
     "source": "How?  I didn't think Dane had girls like you on retainer.\n2500",
-    "ru": "Кем? У Дейна и девки в штате?\n3500"
+    "ru": "Кем? У Дейна и девочки по вызову в штате?\n3500"
   },
   {
     "index": 566,
@@ -4557,7 +4557,7 @@
     "slot": 4100,
     "offset": 60006,
     "source": "What the hell did you do to these people?\n1500",
-    "ru": "Что ты, блядь, натворила?\n2200"
+    "ru": "Что вы с ними сделали, бля?!\n2200"
   },
   {
     "index": 570,
@@ -4565,7 +4565,7 @@
     "slot": 4524,
     "offset": 60104,
     "source": "What was left of him...\n1000",
-    "ru": "Его останки...\n1500"
+    "ru": "То, что осталось...\n1500"
   },
   {
     "index": 571,
@@ -4581,7 +4581,7 @@
     "slot": 2776,
     "offset": 60208,
     "source": "Aight Tera, I almost got all the bodies, what the hell do you want me to do with them?",
-    "ru": "Так, Тера, у меня почти полный кузов трупов. Куда мне их теперь, на хрен, девать?"
+    "ru": "Так, Тера, трупы почти все у меня.\nКуда их, мать твою, девать?"
   },
   {
     "index": 573,
@@ -4589,7 +4589,7 @@
     "slot": 1084,
     "offset": 60386,
     "source": "I don't know if Jane'll be wild about dumping bodies on her front step.",
-    "ru": "Сомневаюсь, что Джейн обрадуется горе трупов у себя на пороге."
+    "ru": "Вряд ли Джейн обрадуется горе трупов на пороге."
   },
   {
     "index": 574,
@@ -4621,7 +4621,7 @@
     "slot": 4428,
     "offset": 60782,
     "source": "Why does a mining vehicle need a goddamn turret?\n2000",
-    "ru": "На хрена шахтерам турель?!\n2800"
+    "ru": "На кой хрен шахтерам турель?!\n2800"
   },
   {
     "index": 578,
@@ -4637,7 +4637,7 @@
     "slot": 3620,
     "offset": 60998,
     "source": "The hell are you doing?\n750",
-    "ru": "Ты че, бля?!\n1400"
+    "ru": "Ты че, блядь?!\n1400"
   },
   {
     "index": 580,
@@ -4653,7 +4653,7 @@
     "slot": 4936,
     "offset": 61212,
     "source": "You'll be fine.  Can't you just imagine people in their underwear?",
-    "ru": "Да все пройдет гладко. Представь, что все вокруг в одних трусах."
+    "ru": "Да все пройдет нормально.\nПредставь их всех в одних трусах."
   },
   {
     "index": 582,
@@ -4669,7 +4669,7 @@
     "slot": 2160,
     "offset": 61418,
     "source": "Wait here Tera, I'm going to check to make sure no one's comin'...\n2000",
-    "ru": "Жди, Тера. Гляну, нет ли хвоста.\n2800"
+    "ru": "Жди тут, Тера. Гляну, нет ли хвоста.\n2800"
   },
   {
     "index": 584,
@@ -4677,7 +4677,7 @@
     "slot": 1896,
     "offset": 61566,
     "source": "Hold up, Jane's calling...\n1000",
-    "ru": "Джейн звонит...\n1500"
+    "ru": "Стой. Джейн звонит.\n1500"
   },
   {
     "index": 585,
@@ -4685,7 +4685,7 @@
     "slot": 1368,
     "offset": 61634,
     "source": "Aight, we'll be here.\n500",
-    "ru": "Ждем.\n1400"
+    "ru": "Ладно, ждем.\n1400"
   },
   {
     "index": 586,
@@ -4693,7 +4693,7 @@
     "slot": 3692,
     "offset": 61690,
     "source": "Stay close to me Tera, looks like Ultor wants to shut you up bad...",
-    "ru": "Тера, не отходи. В Ultor просто мечтают заткнуть тебе рот."
+    "ru": "Тера, держись поближе ко мне.\nВ Ultor мечтают заткнуть тебе рот."
   },
   {
     "index": 587,
@@ -4701,7 +4701,7 @@
     "slot": 1224,
     "offset": 61830,
     "source": "We can hold out here, had the Saints stash some supplies in case shit went bad...\n4000",
-    "ru": "Отобьемся. У Святых тут заначка на случай полного пиздеца.\n5400"
+    "ru": "Отобьемся. У Святых тут заначка\nна случай полного пиздеца.\n5400"
   },
   {
     "index": 588,
@@ -4709,7 +4709,7 @@
     "slot": 4548,
     "offset": 62008,
     "source": "You kiddin' me?  I'm not passing up a chance to hurt Ultor.  Whatchu got for me?",
-    "ru": "Шутишь? Да когда еще выпадет шанс так нагадить Ultor? Выкладывай."
+    "ru": "Шутишь? Да разве я упущу шанс\nнагадить Ultor? Выкладывай."
   },
   {
     "index": 589,
@@ -4725,7 +4725,7 @@
     "slot": 3948,
     "offset": 62290,
     "source": "Well why didn't you say so?",
-    "ru": "Так бы сразу и сказала!"
+    "ru": "Ну, с этого бы и начинать!"
   },
   {
     "index": 591,
@@ -4733,7 +4733,7 @@
     "slot": 2936,
     "offset": 62350,
     "source": "Nothing I couldn't handle.",
-    "ru": "Да ничего, живем."
+    "ru": "Да так, ерунда."
   },
   {
     "index": 592,
@@ -4749,7 +4749,7 @@
     "slot": 4316,
     "offset": 62438,
     "source": "You think she's gonna run it?  Channel Six didn't exactly go crazy over the Zombie Lin story.",
-    "ru": "Думаешь, пустит в эфир? На Channel 6 от сюжета про зомби Лин как-то не прыгали от счастья."
+    "ru": "Думаешь, пустит в эфир? На Channel 6\nот сюжета про зомби Лин были не в восторге."
   },
   {
     "index": 594,
@@ -4773,7 +4773,7 @@
     "slot": 3868,
     "offset": 62712,
     "source": "I'll see what I can do but we're gonna need some proof beyond a couple bodies.  You came to me with this whole thing, you got any other ideas?",
-    "ru": "Посмотрим, что можно сделать. Только пары трупов им явно мало. Ты же все это затеяла. Еще идеи есть?"
+    "ru": "Попробую. Но пары трупов им явно мало.\nЭто же твоя затея. Есть еще идеи?"
   },
   {
     "index": 597,
@@ -4829,7 +4829,7 @@
     "slot": 4580,
     "offset": 63314,
     "source": "I got shot at getting this shit for you, and you're telling me you're nervous about being interviewed?",
-    "ru": "Мне из-за этой твоей хрени чуть башку не прострелили! А у тебя, блядь, мандраж перед интервью?"
+    "ru": "Мне из-за этой твоей хрени чуть башку не прострелили!\nА у тебя, блядь, мандраж перед интервью?"
   },
   {
     "index": 604,
@@ -4845,7 +4845,7 @@
     "slot": 2964,
     "offset": 63616,
     "source": "Did you see me on FUZZ?",
-    "ru": "Видела меня в FUZZ?"
+    "ru": "Помнишь меня в FUZZ?"
   },
   {
     "index": 606,
@@ -4877,7 +4877,7 @@
     "slot": 3984,
     "offset": 63816,
     "source": "How do you know about these bodies?\n1000",
-    "ru": "Про трупы откуда?\n1500"
+    "ru": "Ты откуда знаешь?\n1500"
   },
   {
     "index": 610,
@@ -4893,7 +4893,7 @@
     "slot": 3664,
     "offset": 64040,
     "source": "How?  I didn't think Dane had girls like you on retainer.\n2500",
-    "ru": "Кем? У Дейна и девки в штате?\n3500"
+    "ru": "Кем? У Дейна и девочки по вызову в штате?\n3500"
   },
   {
     "index": 612,
@@ -4925,7 +4925,7 @@
     "slot": 1480,
     "offset": 64274,
     "source": "What the hell did you do to these people?\n1500",
-    "ru": "Что ты, блядь, натворила?\n2200"
+    "ru": "Что вы с ними сделали, бля?!\n2200"
   },
   {
     "index": 616,
@@ -4933,7 +4933,7 @@
     "slot": 1740,
     "offset": 64372,
     "source": "What was left of him...\n1000",
-    "ru": "Его останки...\n1500"
+    "ru": "То, что осталось...\n1500"
   },
   {
     "index": 617,
@@ -4949,7 +4949,7 @@
     "slot": 3552,
     "offset": 64476,
     "source": "Aight Tera, I almost got all the bodies, what the hell do you want me to do with them?",
-    "ru": "Так, Тера, у меня почти полный кузов трупов. Куда мне их теперь, на хрен, девать?"
+    "ru": "Так, Тера, трупы почти все у меня.\nКуда их, мать твою, девать?"
   },
   {
     "index": 619,
@@ -4957,7 +4957,7 @@
     "slot": 4272,
     "offset": 64654,
     "source": "I don't know if Jane'll be wild about dumping bodies on her front step.",
-    "ru": "Сомневаюсь, что Джейн обрадуется горе трупов у себя на пороге."
+    "ru": "Вряд ли Джейн обрадуется горе трупов на пороге."
   },
   {
     "index": 620,
@@ -4989,7 +4989,7 @@
     "slot": 2884,
     "offset": 65050,
     "source": "Why does a mining vehicle need a goddamn turret?\n2000",
-    "ru": "На хрена шахтерам турель?!\n2800"
+    "ru": "На кой хрен шахтерам турель?!\n2800"
   },
   {
     "index": 624,
@@ -5005,7 +5005,7 @@
     "slot": 2704,
     "offset": 65266,
     "source": "The hell are you doing?\n750",
-    "ru": "Ты че, бля?!\n1400"
+    "ru": "Ты че, блядь?!\n1400"
   },
   {
     "index": 626,
@@ -5021,7 +5021,7 @@
     "slot": 1656,
     "offset": 65480,
     "source": "You'll be fine.  Can't you just imagine people in their underwear?",
-    "ru": "Да все пройдет гладко. Представь, что все вокруг в одних трусах."
+    "ru": "Да все пройдет нормально.\nПредставь их всех в одних трусах."
   },
   {
     "index": 628,
@@ -5037,7 +5037,7 @@
     "slot": 2404,
     "offset": 65686,
     "source": "Wait here Tera, I'm going to check to make sure no one's comin'...\n2000",
-    "ru": "Жди, Тера. Гляну, нет ли хвоста.\n2800"
+    "ru": "Жди тут, Тера. Гляну, нет ли хвоста.\n2800"
   },
   {
     "index": 630,
@@ -5045,7 +5045,7 @@
     "slot": 1652,
     "offset": 65834,
     "source": "Hold up, Jane's calling...\n1000",
-    "ru": "Джейн звонит...\n1500"
+    "ru": "Стой. Джейн звонит.\n1500"
   },
   {
     "index": 631,
@@ -5053,7 +5053,7 @@
     "slot": 1152,
     "offset": 65902,
     "source": "Aight, we'll be here.\n500",
-    "ru": "Ждем.\n1400"
+    "ru": "Ладно, ждем.\n1400"
   },
   {
     "index": 632,
@@ -5061,7 +5061,7 @@
     "slot": 2836,
     "offset": 65958,
     "source": "Stay close to me Tera, looks like Ultor wants to shut you up bad...",
-    "ru": "Тера, не отходи. В Ultor просто мечтают заткнуть тебе рот."
+    "ru": "Тера, держись поближе ко мне.\nВ Ultor мечтают заткнуть тебе рот."
   },
   {
     "index": 633,
@@ -5069,7 +5069,7 @@
     "slot": 4484,
     "offset": 66098,
     "source": "We can hold out here, had the Saints stash some supplies in case shit went bad...\n4000",
-    "ru": "Отобьемся. У Святых тут заначка на случай полного пиздеца.\n5400"
+    "ru": "Отобьемся. У Святых тут заначка\nна случай полного пиздеца.\n5400"
   },
   {
     "index": 634,
@@ -5077,7 +5077,7 @@
     "slot": 4068,
     "offset": 66276,
     "source": "Kill the [format][color:red]Masako[/format] that are going after Eric",
-    "ru": "Убейте [format][color:red]бойцов Масако[/format], идущих за Эриком"
+    "ru": "Убейте [format][color:red]бойцов Масако[/format], преследующих Эрика"
   },
   {
     "index": 635,
@@ -5085,7 +5085,7 @@
     "slot": 1124,
     "offset": 66420,
     "source": "Kill all the [format][color:red]targets[/format] Eric calls out",
-    "ru": "Убейте [format][color:red]цели[/format], указанные Эриком"
+    "ru": "Убейте все [format][color:red]цели[/format], названные Эриком"
   },
   {
     "index": 636,
@@ -5093,7 +5093,7 @@
     "slot": 3680,
     "offset": 66552,
     "source": "The days of TPing and feces in a flaming bag are over.  This morning, Channel Six was the victim of the latest childish prank spreading throughout Stilwater: body disposal.  Hopefully this ghoulish trend of exhuming rotting corpses and leaving them for neighbors  to find will be a short lived one.",
-    "ru": "Прошли те времена, когда дома обматывали туалетной бумагой, а под дверь подбрасывали горящий пакет с дерьмом. У детей Стилвотера новая забава. Сегодня утром нам в Channel 6 подбросили трупы. Надеемся, мода выкапывать гниющие тела и оставлять их на радость соседям скоро пройдет."
+    "ru": "Туалетной бумагой и горящими пакетами с дерьмом уже никого не удивишь. В Стилвотере новая детская забава.\nУтром нам в Channel 6 подбросили трупы. Надеемся, мода откапывать покойников на радость соседям скоро пройдет."
   },
   {
     "index": 637,
@@ -5101,7 +5101,7 @@
     "slot": 2400,
     "offset": 67154,
     "source": "Rush hour was worse than usual today thanks to yet another highway battle involving the 3rd Street Saints.  While the target of the hijacking remains unknown,  the aftermath of a speeding truck with no regard to traffic laws is all too familiar to the people of Stilwater.",
-    "ru": "Сегодня в час пик на дорогах было особенно тяжко. На шоссе опять устроили перестрелку \"Святые с 3-й улицы\". Что хотели похитить налетчики, пока неясно. А вот что остается на пути грузовика, который мчится, плюя на все правила, в Стилвотере прекрасно знают."
+    "ru": "В час пик на шоссе опять устроили перестрелку \"Святые с 3-й улицы\". Что хотели похитить, неизвестно.\nА вот что остается на пути летящего на всех парах грузовика, в Стилвотере знают прекрасно."
   },
   {
     "index": 638,
@@ -5109,7 +5109,7 @@
     "slot": 3180,
     "offset": 67704,
     "source": "Risking life and limb, mild mannered reporter Jane Valderama conducted a provocative interview with a rogue Ultor scientist who identified herself only as Tera.  For those who missed it, Valderama's fearless live interview with the deranged microbiologist will be repeated tonight following \"Blood In, Blood Out: The Johnny Gat Story\".",
-    "ru": "Рискуя жизнью, скромная журналистка Джейн Вальдерама взяла скандальное интервью у взбунтовавшейся сотрудницы Ultor, назвавшейся просто Терой. Пропустили прямой эфир? Беседу бесстрашной Вальдерамы с безумным микробиологом повторят сегодня вечером сразу после фильма о Джонни Гэте \"Blood In, Blood Out: The Johnny Gat Story\"."
+    "ru": "Рискуя жизнью, скромная журналистка Джейн Вальдерама взяла интервью у взбунтовавшейся сотрудницы Ultor. Та назвалась просто Терой.\nБеседу с безумным микробиологом повторят вечером после фильма о Джонни Гэте \"Blood In, Blood Out: The Johnny Gat Story\"."
   },
   {
     "index": 639,
@@ -5117,7 +5117,7 @@
     "slot": 3908,
     "offset": 68380,
     "source": "Known philanthropist Eric Gryphon has miraculously survived a brutal car crash that has left dozens dead.  While Mr. Gryphon was unavailable to comment, his co-worker and close friend Dexter Jackson says this of the ordeal, \"I'm just happy that Eric is ok.\"   In unrelated news, police have been unable to figure out how several hundred shell casings appeared on the Stilwater Freeway.",
-    "ru": "Известный филантроп Эрик Грифон чудом выжил в аварии, унесшей десятки жизней. Связаться с ним не удалось, но его коллега и близкий друг Декстер Джексон заявил: \"Я просто счастлив, что с Эриком все хорошо\". А теперь к новости, никак с этим не связанной. Полиция все еще гадает, откуда на автостраде Стилвотера взялось несколько сотен стреляных гильз."
+    "ru": "Авария унесла десятки жизней. Филантроп Эрик Грифон чудом выжил. Его друг и коллега Декстер Джексон заявил: \"Я счастлив, что Эрик цел\".\nА теперь к новости, никак с этим не связанной. Полиция гадает, откуда на автостраде Стилвотера сотни стреляных гильз."
   },
   {
     "index": 640,
@@ -5125,7 +5125,7 @@
     "slot": 2588,
     "offset": 69156,
     "source": "A daring terrorist attack at Stilwater Nuclear was thwarted thanks to the heroic efforts of the Ultor Corporation.  Reason for the attack is unknown, but thanks to the quick action of the security staff the terrorists did not get what they came for.",
-    "ru": "Сотрудники корпорации Ultor героически предотвратили дерзкий теракт на АЭС Стилвотера. Мотивы нападавших пока неясны, но благодаря оперативным действиям охраны террористы так и не получили того, за чем пришли."
+    "ru": "Сотрудники Ultor героически предотвратили теракт на АЭС Стилвотера.\nМотивы неизвестны. Благодаря охране террористы ушли с пустыми руками."
   },
   {
     "index": 641,
@@ -5133,7 +5133,7 @@
     "slot": 3368,
     "offset": 69660,
     "source": "Ultor Family Fun Day has been a staple of Stilwater for the past several years.  What has previously been a summer highlight for kids of all ages has taken a dark and violent turn.  A crazed gunman opened fire randomly at the assembled crowd, killing entertainers and party goers alike.  We may never know what drove the shooter to this point; a divorce, a fear of clowns, a hatred of candy apples...but hopefully what won't elude the people of Stilwater is justice.",
-    "ru": "День семьи Ultor уже стал в Стилвотере традицией. Для детей всех возрастов это главное событие лета. На этот раз праздник обернулся бойней. Обезумевший стрелок открыл огонь по толпе, убивая без разбора и артистов, и гостей. Что толкнуло его на это? Развод? Боязнь клоунов? Ненависть к яблокам в карамели? Возможно, правды мы так и не узнаем. Будем надеяться, что хотя бы справедливости жители Стилвотера добьются."
+    "ru": "День семьи Ultor, любимый праздник детворы Стилвотера, обернулся бойней. Стрелок бил по толпе, убивая и артистов, и гостей.\nРазвод? Боязнь клоунов? Ненависть к яблокам в карамели? Правды мы, возможно, не узнаем. Будем надеяться хотя бы на правосудие."
   },
   {
     "index": 642,
@@ -5357,7 +5357,7 @@
     "slot": 1204,
     "offset": 71860,
     "source": "Julius was right... You never know when to quit.",
-    "ru": "Джулиус был прав... Ты никак не угомонишься."
+    "ru": "Прав был Джулиус... Ты никак не угомонишься."
   },
   {
     "index": 670,
@@ -5389,7 +5389,7 @@
     "slot": 2096,
     "offset": 72254,
     "source": "You listening to me?",
-    "ru": "Ты меня слушаешь?"
+    "ru": "Ты меня слышишь?"
   },
   {
     "index": 674,
@@ -5453,7 +5453,7 @@
     "slot": 1044,
     "offset": 72902,
     "source": "We'll need to thin out the Masako ranks before stopping Dex's shipment.",
-    "ru": "Чтобы сорвать поставку Декса, нам сперва надо проредить ряды Масако."
+    "ru": "Чтобы сорвать поставку Декса,\nсперва придется проредить ряды Масако."
   },
   {
     "index": 682,
@@ -5461,7 +5461,7 @@
     "slot": 2732,
     "offset": 73050,
     "source": "I leave the details up to you.",
-    "ru": "Детали оставляю тебе."
+    "ru": "Как именно - решать тебе."
   },
   {
     "index": 683,
@@ -5469,7 +5469,7 @@
     "slot": 2292,
     "offset": 73116,
     "source": "You won't be alone. The security team at the plant is full of my people.",
-    "ru": "Без поддержки не останешься. В охране станции полно моих людей."
+    "ru": "Без поддержки не останешься.\nВ охране станции полно моих людей."
   },
   {
     "index": 684,
@@ -5477,7 +5477,7 @@
     "slot": 2828,
     "offset": 73266,
     "source": "Dex's people are loading the material into septic trucks. Don't let them leave that island.",
-    "ru": "Люди Декса качают отходы в ассенизаторские машины. Не дай им уехать с острова."
+    "ru": "Люди Декса качают отходы в ассенизаторские машины.\nНе дай им вывезти груз с острова."
   },
   {
     "index": 685,
@@ -5485,7 +5485,7 @@
     "slot": 2932,
     "offset": 73454,
     "source": "Impressive... Now get the remaining trucks down to the dock. My people will take care of it from there.\n2000",
-    "ru": "Браво! Остальные к причалу. Там свои.\n2800"
+    "ru": "Браво! Остальные - к причалу. Там свои.\n2800"
   },
   {
     "index": 686,
@@ -5517,7 +5517,7 @@
     "slot": 4036,
     "offset": 74188,
     "source": "People are starting to scatter. Get on the roof for a better vantage point.",
-    "ru": "Народ разбегается. Поднимись на крышу, оттуда лучше видно."
+    "ru": "Народ разбегается.\nНа крышу, оттуда виднее!"
   },
   {
     "index": 690,
@@ -5533,7 +5533,7 @@
     "slot": 4756,
     "offset": 74426,
     "source": "Now there's someone who needs a harsh lesson in the realities of life...",
-    "ru": "А вот кому пора преподать суровый урок жизни..."
+    "ru": "А вот кому пора преподать урок жизни..."
   },
   {
     "index": 692,
@@ -5541,7 +5541,7 @@
     "slot": 4308,
     "offset": 74576,
     "source": "How about that one? I think I've seen them around Dex's office...",
-    "ru": "А вон то лицо тебе как? Вроде бы мелькало в офисе Декса..."
+    "ru": "Знакомое лицо... Кажется, из офиса Декса. Как тебе?"
   },
   {
     "index": 693,
@@ -5581,7 +5581,7 @@
     "slot": 4096,
     "offset": 75120,
     "source": "You won't get an easier shot than this.",
-    "ru": "Легче мишени не найти."
+    "ru": "Проще мишени не найти."
   },
   {
     "index": 698,
@@ -5605,7 +5605,7 @@
     "slot": 3720,
     "offset": 75434,
     "source": "(sigh) Sutton the Mime... Please put everyone out of their misery...",
-    "ru": "(вздыхает) Мим Саттон... Умоляю, избавь нас всех от мучений."
+    "ru": "(вздыхает) Мим Саттон...\nУмоляю, избавь нас всех от мучений."
   },
   {
     "index": 701,
@@ -5613,7 +5613,7 @@
     "slot": 4032,
     "offset": 75576,
     "source": "I'd like to see that prick do the \"invisible box\" routine after this...",
-    "ru": "Хочу поглядеть, как этот мудак потом покажет \"невидимую коробку\"..."
+    "ru": "Хочу поглядеть, как этот мудак\nпотом покажет \"невидимую коробку\"..."
   },
   {
     "index": 702,
@@ -5645,7 +5645,7 @@
     "slot": 1704,
     "offset": 76078,
     "source": "That is most certainly Dex's stylist.  Someone should have worn a helmet...",
-    "ru": "Это точно стилист Декса. К этому наряду так и просится шлем..."
+    "ru": "Стилист Декса, без сомнения.\nК этому наряду так и просится шлем..."
   },
   {
     "index": 706,
@@ -5669,7 +5669,7 @@
     "slot": 4012,
     "offset": 76470,
     "source": "That's actually not anyone connected to Dex... I'm just repulsed by their face.",
-    "ru": "К Дексу это лицо отношения не имеет... Просто меня от него тошнит."
+    "ru": "Вообще-то Декс тут ни при чем...\nПросто меня от этой рожи тошнит."
   },
   {
     "index": 709,
@@ -5677,7 +5677,7 @@
     "slot": 3516,
     "offset": 76634,
     "source": "Now things are getting interesting...",
-    "ru": "А вот теперь становится интересно..."
+    "ru": "А вот теперь интересно..."
   },
   {
     "index": 710,
@@ -5709,7 +5709,7 @@
     "slot": 1800,
     "offset": 76974,
     "source": "Someone's about to sleep with the fishes... (cough) It sounded better in my head...",
-    "ru": "Кое-кто сегодня ночует с рыбками... (кашляет) В голове звучало лучше."
+    "ru": "Кое-кто сегодня ночует с рыбками...\n(кашляет) В голове звучало лучше."
   },
   {
     "index": 714,
@@ -5717,7 +5717,7 @@
     "slot": 1396,
     "offset": 77146,
     "source": "The only thing that person should catch is a bullet...",
-    "ru": "Пусть для разнообразия пулю поймает."
+    "ru": "Пусть вместо рыбы пулю поймает..."
   },
   {
     "index": 715,
@@ -5733,7 +5733,7 @@
     "slot": 4704,
     "offset": 77378,
     "source": "Dex's dry cleaner is busy eating... You should have a clear shot.",
-    "ru": "У того, кто чистит Дексу костюмы, обед. Цель как на ладони."
+    "ru": "Этот тип чистит Дексу костюмы.\nУ него обед. Цель как на ладони."
   },
   {
     "index": 717,
@@ -5741,7 +5741,7 @@
     "slot": 4360,
     "offset": 77514,
     "source": "Hmm... Dex's personal food tester.  A little lead poisoning should suffice.",
-    "ru": "Хм... Личный дегустатор Декса. Думаю, хватит легкого отравления свинцом."
+    "ru": "Хм... Личный дегустатор Декса.\nЛегкого отравления свинцом хватит."
   },
   {
     "index": 718,
@@ -5765,7 +5765,7 @@
     "slot": 2076,
     "offset": 77914,
     "source": "Dex loaned out that boat. A pity the captain won't go down with the ship.",
-    "ru": "Декс одолжил им катер. Жаль, капитан не пойдет ко дну вместе с ним."
+    "ru": "Этот катер им одолжил Декс.\nЖаль, капитан не пойдет ко дну с судном."
   },
   {
     "index": 721,
@@ -5789,7 +5789,7 @@
     "slot": 2924,
     "offset": 78292,
     "source": "Torbit from marketing is trying to escape by sea. Put a stop to it.",
-    "ru": "Торбит из отдела маркетинга уходит морем. Помешай ему."
+    "ru": "Торбит из маркетинга уходит морем. Останови его."
   },
   {
     "index": 724,
@@ -5805,7 +5805,7 @@
     "slot": 3980,
     "offset": 78536,
     "source": "Hmm, only a decoy for one of the Ultor VPs... but don't let that stop you if you're so inclined.",
-    "ru": "Хм... Всего лишь двойник одного из вице-президентов Ultor. Но если руки чешутся, не стесняйся."
+    "ru": "Хм... Это двойник вице-президента Ultor.\nНо если руки чешутся, не стесняйся."
   },
   {
     "index": 726,
@@ -5813,7 +5813,7 @@
     "slot": 4640,
     "offset": 78734,
     "source": "They claim those limos are bulletproof... Care to test that theory?",
-    "ru": "Говорят, эти лимузины пуленепробиваемые. Проверим теорию?"
+    "ru": "Говорят, эти лимузины пуль не боятся. Проверим?"
   },
   {
     "index": 727,
@@ -5829,7 +5829,7 @@
     "slot": 2220,
     "offset": 79004,
     "source": "That imbecile insists on wearing that outfit to the office... I never want to see it again.",
-    "ru": "Этот кретин еще и в офис в таком виде ходит. Чтоб я больше не видел этого костюма!"
+    "ru": "Этот кретин даже в офис так ходит.\nГлаза бы мои не видели этот костюм!"
   },
   {
     "index": 729,
@@ -5837,7 +5837,7 @@
     "slot": 2796,
     "offset": 79192,
     "source": "Dex forces that fool to peddle month old hotdogs in our cafeteria... Please put an end to the problem.",
-    "ru": "Декс велит этому олуху сбывать в буфете хот-доги месячной давности. Положи этому конец, прошу."
+    "ru": "По приказу Декса этот олух продает в буфете\nхот-доги месячной давности. Положи этому конец, прошу."
   },
   {
     "index": 730,
@@ -5853,7 +5853,7 @@
     "slot": 1476,
     "offset": 79578,
     "source": "The 3rd annual Executive Pirate Bay Run is about to begin.  Here's your chance to knock a few rungs off the corporate ladder.",
-    "ru": "Стартует третий ежегодный забег директоров по Пиратской бухте. Твой шанс выбить пару ступенек из карьерной лестницы."
+    "ru": "Стартует третий забег директоров по Пиратской бухте.\nТвой шанс выбить пару ступенек из карьерной лестницы."
   },
   {
     "index": 732,
@@ -5869,7 +5869,7 @@
     "slot": 2920,
     "offset": 79944,
     "source": "Just don't forget that I can't help you if I'm dead.",
-    "ru": "Учти, мертвым я тебе уже не помогу."
+    "ru": "Учти, с того света я тебе уже не помогу."
   },
   {
     "index": 734,
@@ -5877,7 +5877,7 @@
     "slot": 2700,
     "offset": 80054,
     "source": "That was unpleasant... Dex will have gotten the message by now.  We're finished here.  Meet me near the boardwalk.\n2500",
-    "ru": "Декс намек понял. Жду на набережной.\n3500"
+    "ru": "Декс понял намек. Жду тебя на набережной.\n3500"
   },
   {
     "index": 735,
@@ -5893,7 +5893,7 @@
     "slot": 2556,
     "offset": 80406,
     "source": "We gotta move fast! I can't get a shot with this shit in the way!",
-    "ru": "Жми! Из-за этой хуйни мне не выстрелить!"
+    "ru": "Жми! Из-за этой хуйни я стрелять не могу!"
   },
   {
     "index": 737,
@@ -5917,7 +5917,7 @@
     "slot": 4620,
     "offset": 80668,
     "source": "We're gonna do this the hard way... Keep your head down till I get us a car.",
-    "ru": "Ну, раз по-хорошему не вышло... Не высовывайся, пока я не найду тачку."
+    "ru": "Ну, раз по-хорошему не вышло...\nНе высовывайся, пока я не найду тачку."
   },
   {
     "index": 740,
@@ -5925,7 +5925,7 @@
     "slot": 3644,
     "offset": 80826,
     "source": "Quit your bitching, you're still alive ain't you?",
-    "ru": "Хорош, блядь, ныть! Живой же!"
+    "ru": "Еще дышишь? Вот и не ной, блядь!"
   },
   {
     "index": 741,
@@ -5933,7 +5933,7 @@
     "slot": 1648,
     "offset": 80930,
     "source": "This ain't gonna work. Swing around so I can get a better shot!",
-    "ru": "Так не пойдет. Развернись, дай мне нормально прицелиться!"
+    "ru": "Так не пойдет. Развернись,\nдай мне нормально прицелиться!"
   },
   {
     "index": 742,
@@ -5941,7 +5941,7 @@
     "slot": 4636,
     "offset": 81062,
     "source": "If these bitches are just gonna stand there, it's their own funeral...",
-    "ru": "Стоят, суки, как вкопанные. Могильщикам меньше работы..."
+    "ru": "Стоят, суки, как вкопанные.\nМогильщикам меньше работы..."
   },
   {
     "index": 743,
@@ -5973,7 +5973,7 @@
     "slot": 2824,
     "offset": 81438,
     "source": "I'm having a little too much fun.",
-    "ru": "А я что-то вхожу во вкус."
+    "ru": "А я, кажется, вхожу во вкус."
   },
   {
     "index": 747,
@@ -5981,7 +5981,7 @@
     "slot": 1264,
     "offset": 81510,
     "source": "He ain't you, and that's good enough for me.",
-    "ru": "Он не ты. С меня и этого хватит."
+    "ru": "Он не ты. Мне этого хватит."
   },
   {
     "index": 748,
@@ -6013,7 +6013,7 @@
     "slot": 3612,
     "offset": 81848,
     "source": "You weren't gonna be needing this radioactive waste, were you?",
-    "ru": "Тебе эти радиоактивные отходы случаем не нужны?"
+    "ru": "Слушай, тебе эти радиоактивные отходы не нужны?"
   },
   {
     "index": 752,
@@ -6021,7 +6021,7 @@
     "slot": 4216,
     "offset": 81978,
     "source": "Because I could just drop it off at your office if you did.",
-    "ru": "А то я могу прямо к тебе в офис завезти."
+    "ru": "А то могу прямо в офис подкинуть."
   },
   {
     "index": 753,
@@ -6029,7 +6029,7 @@
     "slot": 4928,
     "offset": 82102,
     "source": "Maybe leave a bouquet of flowers to go with it...",
-    "ru": "Могу еще и букетик приложить..."
+    "ru": "Может, еще и букетик приложить?"
   },
   {
     "index": 754,
@@ -6045,7 +6045,7 @@
     "slot": 4268,
     "offset": 82238,
     "source": "How's the view?",
-    "ru": "Ну как там вид?"
+    "ru": "Ну как вид?"
   },
   {
     "index": 756,
@@ -6069,7 +6069,7 @@
     "slot": 2520,
     "offset": 82426,
     "source": "Looks like we got Dex's attention then.",
-    "ru": "Ну вот, Декс нас заметил."
+    "ru": "Ну вот, теперь Декс нас заметил."
   },
   {
     "index": 759,
@@ -6085,7 +6085,7 @@
     "slot": 1216,
     "offset": 82608,
     "source": "We gotta move fast! I can't get a shot with this shit in the way!",
-    "ru": "Жми! Из-за этой хуйни мне не выстрелить!"
+    "ru": "Жми! Из-за этой хуйни я стрелять не могу!"
   },
   {
     "index": 761,
@@ -6109,7 +6109,7 @@
     "slot": 3088,
     "offset": 82870,
     "source": "We're gonna do this the hard way... Keep your head down till I get us a car.",
-    "ru": "Ну, раз по-хорошему не вышло... Не высовывайся, пока я не найду тачку."
+    "ru": "Ну, раз по-хорошему не вышло...\nНе высовывайся, пока я не найду тачку."
   },
   {
     "index": 764,
@@ -6117,7 +6117,7 @@
     "slot": 4136,
     "offset": 83028,
     "source": "Quit your bitching, you're still alive ain't you?",
-    "ru": "Хорош, блядь, ныть! Живой же!"
+    "ru": "Еще дышишь? Вот и не ной, блядь!"
   },
   {
     "index": 765,
@@ -6125,7 +6125,7 @@
     "slot": 1892,
     "offset": 83132,
     "source": "This ain't gonna work. Swing around so I can get a better shot!",
-    "ru": "Так не пойдет. Развернись, дай мне нормально прицелиться!"
+    "ru": "Так не пойдет. Развернись,\nдай мне нормально прицелиться!"
   },
   {
     "index": 766,
@@ -6133,7 +6133,7 @@
     "slot": 2092,
     "offset": 83264,
     "source": "If these bitches are just gonna stand there, it's their own funeral...",
-    "ru": "Стоят, суки, как вкопанные. Могильщикам меньше работы..."
+    "ru": "Стоят, суки, как вкопанные.\nМогильщикам меньше работы..."
   },
   {
     "index": 767,
@@ -6165,7 +6165,7 @@
     "slot": 4384,
     "offset": 83640,
     "source": "I'm having a little too much fun.",
-    "ru": "А я что-то вхожу во вкус."
+    "ru": "А я, кажется, вхожу во вкус."
   },
   {
     "index": 771,
@@ -6173,7 +6173,7 @@
     "slot": 3660,
     "offset": 83712,
     "source": "He ain't you, and that's good enough for me.",
-    "ru": "Он не ты. С меня и этого хватит."
+    "ru": "Он не ты. Мне этого хватит."
   },
   {
     "index": 772,
@@ -6205,7 +6205,7 @@
     "slot": 1076,
     "offset": 84050,
     "source": "You weren't gonna be needing this radioactive waste, were you?",
-    "ru": "Тебе эти радиоактивные отходы случаем не нужны?"
+    "ru": "Слушай, тебе эти радиоактивные отходы не нужны?"
   },
   {
     "index": 776,
@@ -6213,7 +6213,7 @@
     "slot": 2764,
     "offset": 84180,
     "source": "Because I could just drop it off at your office if you did.",
-    "ru": "А то я могу прямо к тебе в офис завезти."
+    "ru": "А то могу прямо в офис подкинуть."
   },
   {
     "index": 777,
@@ -6221,7 +6221,7 @@
     "slot": 2332,
     "offset": 84304,
     "source": "Maybe leave a bouquet of flowers to go with it...",
-    "ru": "Могу еще и букетик приложить..."
+    "ru": "Может, еще и букетик приложить?"
   },
   {
     "index": 778,
@@ -6237,7 +6237,7 @@
     "slot": 2696,
     "offset": 84440,
     "source": "How's the view?",
-    "ru": "Ну как там вид?"
+    "ru": "Ну как вид?"
   },
   {
     "index": 780,
@@ -6261,7 +6261,7 @@
     "slot": 3976,
     "offset": 84628,
     "source": "Looks like we got Dex's attention then.",
-    "ru": "Ну вот, Декс нас заметил."
+    "ru": "Ну вот, теперь Декс нас заметил."
   },
   {
     "index": 783,
@@ -6277,7 +6277,7 @@
     "slot": 4480,
     "offset": 84810,
     "source": "We gotta move fast! I can't get a shot with this shit in the way!",
-    "ru": "Жми! Из-за этой хуйни мне не выстрелить!"
+    "ru": "Жми! Из-за этой хуйни я стрелять не могу!"
   },
   {
     "index": 785,
@@ -6301,7 +6301,7 @@
     "slot": 2444,
     "offset": 85072,
     "source": "We're gonna do this the hard way... Keep your head down till I get us a car.",
-    "ru": "Ну, раз по-хорошему не вышло... Не высовывайся, пока я не найду тачку."
+    "ru": "Ну, раз по-хорошему не вышло...\nНе высовывайся, пока я не найду тачку."
   },
   {
     "index": 788,
@@ -6309,7 +6309,7 @@
     "slot": 1552,
     "offset": 85230,
     "source": "Quit your bitching, you're still alive ain't you?",
-    "ru": "Хорош, блядь, ныть! Живой же!"
+    "ru": "Еще дышишь? Вот и не ной, блядь!"
   },
   {
     "index": 789,
@@ -6317,7 +6317,7 @@
     "slot": 3084,
     "offset": 85334,
     "source": "This ain't gonna work. Swing around so I can get a better shot!",
-    "ru": "Так не пойдет. Развернись, дай мне нормально прицелиться!"
+    "ru": "Так не пойдет. Развернись,\nдай мне нормально прицелиться!"
   },
   {
     "index": 790,
@@ -6325,7 +6325,7 @@
     "slot": 3172,
     "offset": 85466,
     "source": "If these bitches are just gonna stand there, it's their own funeral...",
-    "ru": "Стоят, суки, как вкопанные. Могильщикам меньше работы..."
+    "ru": "Стоят, суки, как вкопанные.\nМогильщикам меньше работы..."
   },
   {
     "index": 791,
@@ -6357,7 +6357,7 @@
     "slot": 1200,
     "offset": 85842,
     "source": "I'm having a little too much fun.",
-    "ru": "А я что-то вхожу во вкус."
+    "ru": "А я, кажется, вхожу во вкус."
   },
   {
     "index": 795,
@@ -6365,7 +6365,7 @@
     "slot": 2860,
     "offset": 85914,
     "source": "He ain't you, and that's good enough for me.",
-    "ru": "Он не ты. С меня и этого хватит."
+    "ru": "Он не ты. Мне этого хватит."
   },
   {
     "index": 796,
@@ -6397,7 +6397,7 @@
     "slot": 4248,
     "offset": 86252,
     "source": "You weren't gonna be needing this radioactive waste, were you?",
-    "ru": "Тебе эти радиоактивные отходы случаем не нужны?"
+    "ru": "Слушай, тебе эти радиоактивные отходы не нужны?"
   },
   {
     "index": 800,
@@ -6405,7 +6405,7 @@
     "slot": 3508,
     "offset": 86382,
     "source": "Because I could just drop it off at your office if you did.",
-    "ru": "А то я могу прямо к тебе в офис завезти."
+    "ru": "А то могу прямо в офис подкинуть."
   },
   {
     "index": 801,
@@ -6413,7 +6413,7 @@
     "slot": 3144,
     "offset": 86506,
     "source": "Maybe leave a bouquet of flowers to go with it...",
-    "ru": "Могу еще и букетик приложить..."
+    "ru": "Может, еще и букетик приложить?"
   },
   {
     "index": 802,
@@ -6429,7 +6429,7 @@
     "slot": 3584,
     "offset": 86642,
     "source": "How's the view?",
-    "ru": "Ну как там вид?"
+    "ru": "Ну как вид?"
   },
   {
     "index": 804,
@@ -6453,7 +6453,7 @@
     "slot": 1364,
     "offset": 86830,
     "source": "Looks like we got Dex's attention then.",
-    "ru": "Ну вот, Декс нас заметил."
+    "ru": "Ну вот, теперь Декс нас заметил."
   },
   {
     "index": 807,
@@ -6469,7 +6469,7 @@
     "slot": 2396,
     "offset": 87012,
     "source": "We gotta move fast! I can't get a shot with this shit in the way!",
-    "ru": "Жми! Из-за этой хуйни мне не выстрелить!"
+    "ru": "Жми! Из-за этой хуйни я стрелять не могу!"
   },
   {
     "index": 809,
@@ -6493,7 +6493,7 @@
     "slot": 4352,
     "offset": 87274,
     "source": "We're gonna do this the hard way... Keep your head down till I get us a car.",
-    "ru": "Ну, раз по-хорошему не вышло... Не высовывайся, пока я не найду тачку."
+    "ru": "Ну, раз по-хорошему не вышло...\nНе высовывайся, пока я не найду тачку."
   },
   {
     "index": 812,
@@ -6501,7 +6501,7 @@
     "slot": 3472,
     "offset": 87432,
     "source": "Quit your bitching, you're still alive ain't you?",
-    "ru": "Хорош, блядь, ныть! Живой же!"
+    "ru": "Еще дышишь? Вот и не ной, блядь!"
   },
   {
     "index": 813,
@@ -6509,7 +6509,7 @@
     "slot": 3544,
     "offset": 87536,
     "source": "This ain't gonna work. Swing around so I can get a better shot!",
-    "ru": "Так не пойдет. Развернись, дай мне нормально прицелиться!"
+    "ru": "Так не пойдет. Развернись,\nдай мне нормально прицелиться!"
   },
   {
     "index": 814,
@@ -6517,7 +6517,7 @@
     "slot": 1572,
     "offset": 87668,
     "source": "If these bitches are just gonna stand there, it's their own funeral...",
-    "ru": "Стоят, суки, как вкопанные. Могильщикам меньше работы..."
+    "ru": "Стоят, суки, как вкопанные.\nМогильщикам меньше работы..."
   },
   {
     "index": 815,
@@ -6549,7 +6549,7 @@
     "slot": 4572,
     "offset": 88044,
     "source": "I'm having a little too much fun.",
-    "ru": "А я что-то вхожу во вкус."
+    "ru": "А я, кажется, вхожу во вкус."
   },
   {
     "index": 819,
@@ -6557,7 +6557,7 @@
     "slot": 3436,
     "offset": 88116,
     "source": "He ain't you, and that's good enough for me.",
-    "ru": "Он не ты. С меня и этого хватит."
+    "ru": "Он не ты. Мне этого хватит."
   },
   {
     "index": 820,
@@ -6589,7 +6589,7 @@
     "slot": 1792,
     "offset": 88454,
     "source": "You weren't gonna be needing this radioactive waste, were you?",
-    "ru": "Тебе эти радиоактивные отходы случаем не нужны?"
+    "ru": "Слушай, тебе эти радиоактивные отходы не нужны?"
   },
   {
     "index": 824,
@@ -6597,7 +6597,7 @@
     "slot": 1940,
     "offset": 88584,
     "source": "Because I could just drop it off at your office if you did.",
-    "ru": "А то я могу прямо к тебе в офис завезти."
+    "ru": "А то могу прямо в офис подкинуть."
   },
   {
     "index": 825,
@@ -6605,7 +6605,7 @@
     "slot": 2612,
     "offset": 88708,
     "source": "Maybe leave a bouquet of flowers to go with it...",
-    "ru": "Могу еще и букетик приложить..."
+    "ru": "Может, еще и букетик приложить?"
   },
   {
     "index": 826,
@@ -6621,7 +6621,7 @@
     "slot": 2016,
     "offset": 88844,
     "source": "How's the view?",
-    "ru": "Ну как там вид?"
+    "ru": "Ну как вид?"
   },
   {
     "index": 828,
@@ -6645,7 +6645,7 @@
     "slot": 4788,
     "offset": 89032,
     "source": "Looks like we got Dex's attention then.",
-    "ru": "Ну вот, Декс нас заметил."
+    "ru": "Ну вот, теперь Декс нас заметил."
   },
   {
     "index": 831,
@@ -6661,7 +6661,7 @@
     "slot": 1904,
     "offset": 89214,
     "source": "We gotta move fast! I can't get a shot with this shit in the way!",
-    "ru": "Жми! Из-за этой хуйни мне не выстрелить!"
+    "ru": "Жми! Из-за этой хуйни я стрелять не могу!"
   },
   {
     "index": 833,
@@ -6685,7 +6685,7 @@
     "slot": 3940,
     "offset": 89476,
     "source": "We're gonna do this the hard way... Keep your head down till I get us a car.",
-    "ru": "Ну, раз по-хорошему не вышло... Не высовывайся, пока я не найду тачку."
+    "ru": "Ну, раз по-хорошему не вышло...\nНе высовывайся, пока я не найду тачку."
   },
   {
     "index": 836,
@@ -6693,7 +6693,7 @@
     "slot": 4884,
     "offset": 89634,
     "source": "Quit your bitching, you're still alive ain't you?",
-    "ru": "Хорош, блядь, ныть! Живой же!"
+    "ru": "Еще дышишь? Вот и не ной, блядь!"
   },
   {
     "index": 837,
@@ -6701,7 +6701,7 @@
     "slot": 3756,
     "offset": 89738,
     "source": "This ain't gonna work. Swing around so I can get a better shot!",
-    "ru": "Так не пойдет. Развернись, дай мне нормально прицелиться!"
+    "ru": "Так не пойдет. Развернись,\nдай мне нормально прицелиться!"
   },
   {
     "index": 838,
@@ -6709,7 +6709,7 @@
     "slot": 2960,
     "offset": 89870,
     "source": "If these bitches are just gonna stand there, it's their own funeral...",
-    "ru": "Стоят, суки, как вкопанные. Могильщикам меньше работы..."
+    "ru": "Стоят, суки, как вкопанные.\nМогильщикам меньше работы..."
   },
   {
     "index": 839,
@@ -6741,7 +6741,7 @@
     "slot": 2116,
     "offset": 90246,
     "source": "I'm having a little too much fun.",
-    "ru": "А я что-то вхожу во вкус."
+    "ru": "А я, кажется, вхожу во вкус."
   },
   {
     "index": 843,
@@ -6749,7 +6749,7 @@
     "slot": 1852,
     "offset": 90318,
     "source": "He ain't you, and that's good enough for me.",
-    "ru": "Он не ты. С меня и этого хватит."
+    "ru": "Он не ты. Мне этого хватит."
   },
   {
     "index": 844,
@@ -6781,7 +6781,7 @@
     "slot": 3220,
     "offset": 90656,
     "source": "You weren't gonna be needing this radioactive waste, were you?",
-    "ru": "Тебе эти радиоактивные отходы случаем не нужны?"
+    "ru": "Слушай, тебе эти радиоактивные отходы не нужны?"
   },
   {
     "index": 848,
@@ -6789,7 +6789,7 @@
     "slot": 4512,
     "offset": 90786,
     "source": "Because I could just drop it off at your office if you did.",
-    "ru": "А то я могу прямо к тебе в офис завезти."
+    "ru": "А то могу прямо в офис подкинуть."
   },
   {
     "index": 849,
@@ -6797,7 +6797,7 @@
     "slot": 4088,
     "offset": 90910,
     "source": "Maybe leave a bouquet of flowers to go with it...",
-    "ru": "Могу еще и букетик приложить..."
+    "ru": "Может, еще и букетик приложить?"
   },
   {
     "index": 850,
@@ -6813,7 +6813,7 @@
     "slot": 4416,
     "offset": 91046,
     "source": "How's the view?",
-    "ru": "Ну как там вид?"
+    "ru": "Ну как вид?"
   },
   {
     "index": 852,
@@ -6837,7 +6837,7 @@
     "slot": 2184,
     "offset": 91234,
     "source": "Looks like we got Dex's attention then.",
-    "ru": "Ну вот, Декс нас заметил."
+    "ru": "Ну вот, теперь Декс нас заметил."
   },
   {
     "index": 855,
@@ -6853,7 +6853,7 @@
     "slot": 4244,
     "offset": 91416,
     "source": "We gotta move fast! I can't get a shot with this shit in the way!",
-    "ru": "Жми! Из-за этой хуйни мне не выстрелить!"
+    "ru": "Жми! Из-за этой хуйни я стрелять не могу!"
   },
   {
     "index": 857,
@@ -6877,7 +6877,7 @@
     "slot": 2244,
     "offset": 91678,
     "source": "We're gonna do this the hard way... Keep your head down till I get us a car.",
-    "ru": "Ну, раз по-хорошему не вышло... Не высовывайся, пока я не найду тачку."
+    "ru": "Ну, раз по-хорошему не вышло...\nНе высовывайся, пока я не найду тачку."
   },
   {
     "index": 860,
@@ -6885,7 +6885,7 @@
     "slot": 1308,
     "offset": 91836,
     "source": "Quit your bitching, you're still alive ain't you?",
-    "ru": "Хорош, блядь, ныть! Живой же!"
+    "ru": "Еще дышишь? Вот и не ной, блядь!"
   },
   {
     "index": 861,
@@ -6893,7 +6893,7 @@
     "slot": 1040,
     "offset": 91940,
     "source": "This ain't gonna work. Swing around so I can get a better shot!",
-    "ru": "Так не пойдет. Развернись, дай мне нормально прицелиться!"
+    "ru": "Так не пойдет. Развернись,\nдай мне нормально прицелиться!"
   },
   {
     "index": 862,
@@ -6901,7 +6901,7 @@
     "slot": 2052,
     "offset": 92072,
     "source": "If these bitches are just gonna stand there, it's their own funeral...",
-    "ru": "Стоят, суки, как вкопанные. Могильщикам меньше работы..."
+    "ru": "Стоят, суки, как вкопанные.\nМогильщикам меньше работы..."
   },
   {
     "index": 863,
@@ -6933,7 +6933,7 @@
     "slot": 3404,
     "offset": 92448,
     "source": "I'm having a little too much fun.",
-    "ru": "А я что-то вхожу во вкус."
+    "ru": "А я, кажется, вхожу во вкус."
   },
   {
     "index": 867,
@@ -6941,7 +6941,7 @@
     "slot": 4680,
     "offset": 92520,
     "source": "He ain't you, and that's good enough for me.",
-    "ru": "Он не ты. С меня и этого хватит."
+    "ru": "Он не ты. Мне этого хватит."
   },
   {
     "index": 868,
@@ -6973,7 +6973,7 @@
     "slot": 2048,
     "offset": 92858,
     "source": "You weren't gonna be needing this radioactive waste, were you?",
-    "ru": "Тебе эти радиоактивные отходы случаем не нужны?"
+    "ru": "Слушай, тебе эти радиоактивные отходы не нужны?"
   },
   {
     "index": 872,
@@ -6981,7 +6981,7 @@
     "slot": 1776,
     "offset": 92988,
     "source": "Because I could just drop it off at your office if you did.",
-    "ru": "А то я могу прямо к тебе в офис завезти."
+    "ru": "А то могу прямо в офис подкинуть."
   },
   {
     "index": 873,
@@ -6989,7 +6989,7 @@
     "slot": 1512,
     "offset": 93112,
     "source": "Maybe leave a bouquet of flowers to go with it...",
-    "ru": "Могу еще и букетик приложить..."
+    "ru": "Может, еще и букетик приложить?"
   },
   {
     "index": 874,
@@ -7005,7 +7005,7 @@
     "slot": 1820,
     "offset": 93248,
     "source": "How's the view?",
-    "ru": "Ну как там вид?"
+    "ru": "Ну как вид?"
   },
   {
     "index": 876,
@@ -7029,7 +7029,7 @@
     "slot": 3008,
     "offset": 93436,
     "source": "Looks like we got Dex's attention then.",
-    "ru": "Ну вот, Декс нас заметил."
+    "ru": "Ну вот, теперь Декс нас заметил."
   },
   {
     "index": 879,
@@ -7045,7 +7045,7 @@
     "slot": 1388,
     "offset": 93594,
     "source": "No you did, I just wanna make sure it still sounds crazy the second time around.",
-    "ru": "Да все понятно. Просто интересно, во второй раз это прозвучит так же бредово?"
+    "ru": "Да все понятно. Просто интересно,\nво второй раз это прозвучит так же бредово?"
   },
   {
     "index": 881,
@@ -7053,7 +7053,7 @@
     "slot": 1788,
     "offset": 93760,
     "source": "Yeah. Hurt Dex.  Not fight a goddamn army.",
-    "ru": "Декса достать, а не с армией воевать, бля!"
+    "ru": "Достать Декса, а не с армией воевать, бля!"
   },
   {
     "index": 882,
@@ -7061,7 +7061,7 @@
     "slot": 2692,
     "offset": 93850,
     "source": "From who? A bunch of Ultor rent a cops?  They're not shooting their own.",
-    "ru": "Кто? Эти ряженые копы из Ultor? Да они по своим стрелять не будут."
+    "ru": "Кто? Эти ряженые копы из Ultor?\nДа они по своим стрелять не будут."
   },
   {
     "index": 883,
@@ -7069,7 +7069,7 @@
     "slot": 2392,
     "offset": 94000,
     "source": "Please, Ultor wouldn't care, I've heard stories about what happens in the Pyramid.",
-    "ru": "Ой, да в Ultor всем насрать. Знаю я, что у вас в \"Пирамиде\" творится."
+    "ru": "Да брось, в Ultor всем насрать.\nЗнаю я, что у вас в \"Пирамиде\" творится."
   },
   {
     "index": 884,
@@ -7077,7 +7077,7 @@
     "slot": 1632,
     "offset": 94170,
     "source": "That's encouraging.",
-    "ru": "Обнадежил."
+    "ru": "Обнадеживает."
   },
   {
     "index": 885,
@@ -7093,7 +7093,7 @@
     "slot": 4612,
     "offset": 94234,
     "source": "The fuck you mean he's gone!",
-    "ru": "В смысле, блядь, уехал?!"
+    "ru": "Как это, блядь, уехал?!"
   },
   {
     "index": 887,
@@ -7101,7 +7101,7 @@
     "slot": 3464,
     "offset": 94296,
     "source": "This is bullshit Gryphon!",
-    "ru": "Это что за хуйня, Грифон?"
+    "ru": "Что за хуйня, Грифон?!"
   },
   {
     "index": 888,
@@ -7109,7 +7109,7 @@
     "slot": 3752,
     "offset": 94352,
     "source": "I swear to God, if I find out you helped him...",
-    "ru": "Клянусь, если узнаю, что ты ему помог..."
+    "ru": "Клянусь, если узнаю, что ты ему помогаешь..."
   },
   {
     "index": 889,
@@ -7117,7 +7117,7 @@
     "slot": 4748,
     "offset": 94452,
     "source": "Then make it right.",
-    "ru": "Тогда исправь."
+    "ru": "Тогда исправь это."
   },
   {
     "index": 890,
@@ -7125,7 +7125,7 @@
     "slot": 4300,
     "offset": 94496,
     "source": "Fine, I can't get Dex?  You're gonna help me get his people.",
-    "ru": "Ладно. Не достать Декса - поможешь достать его людей."
+    "ru": "Не достать Декса? Тогда поможешь достать его людей."
   },
   {
     "index": 891,
@@ -7133,7 +7133,7 @@
     "slot": 3672,
     "offset": 94622,
     "source": "His friends, his soldiers, his fucking favorite street magician...if it's someone Dex cared about I want 'em dead!",
-    "ru": "Друзей, бойцов, да хоть его любимого уличного фокусника, блядь! Все, кто дорог Дексу, должны сдохнуть!"
+    "ru": "Друзей, бойцов, да хоть любимого уличного фокусника Декса!\nПусть, блядь, сдохнут все, кто ему дорог!"
   },
   {
     "index": 892,
@@ -7141,7 +7141,7 @@
     "slot": 1696,
     "offset": 94856,
     "source": "You think they gonna come down on you for this?",
-    "ru": "Как думаешь, тебе за это влетит?"
+    "ru": "Думаешь, тебе за это влетит?"
   },
   {
     "index": 893,
@@ -7157,7 +7157,7 @@
     "slot": 2756,
     "offset": 95064,
     "source": "Anytime.",
-    "ru": "Не стоит"
+    "ru": "Всегда!"
   },
   {
     "index": 895,
@@ -7165,7 +7165,7 @@
     "slot": 1732,
     "offset": 95086,
     "source": "I'm gonna find out which city Dex ran to and get the bitch.",
-    "ru": "Узнаю, в какой город удрал Декс, и достану эту суку."
+    "ru": "Выясню, в какой город свалил Декс, и достану эту суку."
   },
   {
     "index": 896,
@@ -7173,7 +7173,7 @@
     "slot": 1460,
     "offset": 95210,
     "source": "As long as you don't come after me and mine, you can go to Mars for all I care.",
-    "ru": "Пока меня и моих не трогаешь, мне насрать. Лети хоть на Марс."
+    "ru": "Пока меня и моих не трогаешь,\nмне насрать. Лети хоть на Марс."
   },
   {
     "index": 897,
@@ -7181,7 +7181,7 @@
     "slot": 1772,
     "offset": 95374,
     "source": "I wanted some Freckle Bitches and a blowjob, but I've learned to deal with disappointment.  Whatchu need from the Saints?",
-    "ru": "А мне хотелось бургера из Freckle Bitches и минета. Но к обломам привыкаешь. Чего тебе от Святых надо?"
+    "ru": "А мне хотелось бургера из Freckle Bitches и минета.\nНо к обломам привыкаешь. Чего тебе от Святых надо?"
   },
   {
     "index": 898,
@@ -7189,7 +7189,7 @@
     "slot": 2044,
     "offset": 95622,
     "source": "That's probably one of those things you should have thought about 'fore you tried to have the boss killed in a church.",
-    "ru": "Об этом стоило подумать до того, как вы решили грохнуть босса прямо в церкви."
+    "ru": "Об этом стоило подумать до того,\nкак вы решили грохнуть босса прямо в церкви."
   },
   {
     "index": 899,
@@ -7197,7 +7197,7 @@
     "slot": 2584,
     "offset": 95864,
     "source": "I'm just sayin' attempted murder doesn't breed trust.",
-    "ru": "Я к тому, что покушение к доверию не располагает."
+    "ru": "После покушения как-то трудно доверять людям."
   },
   {
     "index": 900,
@@ -7213,7 +7213,7 @@
     "slot": 1036,
     "offset": 96106,
     "source": "Dex?  Isn't he part of the Ultor family?",
-    "ru": "Декс? А он разве не из семьи Ultor?"
+    "ru": "Декс? Он же из дружной семьи Ultor?"
   },
   {
     "index": 902,
@@ -7221,7 +7221,7 @@
     "slot": 2728,
     "offset": 96192,
     "source": "Yeah, but they don't try to kill each other.",
-    "ru": "Но не пытаются же друг друга поубивать."
+    "ru": "Но не убивают же друг друга."
   },
   {
     "index": 903,
@@ -7253,7 +7253,7 @@
     "slot": 1360,
     "offset": 96494,
     "source": "I had nothing to do with that, you really need to separate the man from the company.",
-    "ru": "Я тут ни при чем. Пора бы уже научиться отличать меня от корпорации."
+    "ru": "Я тут ни при чем. Не путай меня с корпорацией."
   },
   {
     "index": 907,
@@ -7269,7 +7269,7 @@
     "slot": 2856,
     "offset": 96720,
     "source": "  Look, Dex's people are on their way, if I don't get out of here soon the Masako are gonna kill me.",
-    "ru": "  Слушай, люди Декса уже едут. Если сейчас же отсюда не убраться, Масако меня прикончат."
+    "ru": "  Слушай, люди Декса уже на подходе.\nЕсли я сейчас не уеду, Масако меня прикончат."
   },
   {
     "index": 909,
@@ -7293,7 +7293,7 @@
     "slot": 1140,
     "offset": 97008,
     "source": "You get me through this alive and you'll find out.",
-    "ru": "Вытащишь меня отсюда живым - узнаешь."
+    "ru": "Вытащишь меня отсюда - узнаешь."
   },
   {
     "index": 912,
@@ -7317,7 +7317,7 @@
     "slot": 4212,
     "offset": 97180,
     "source": "Well. I figure you can't kill me at the office.",
-    "ru": "Ну, в офисе ты вряд ли станешь меня убивать."
+    "ru": "В офисе ты меня вряд ли убьешь."
   },
   {
     "index": 915,
@@ -7341,7 +7341,7 @@
     "slot": 4028,
     "offset": 97428,
     "source": "I thought I made myself quite clear.",
-    "ru": "Мне казалось, я ясно выразился."
+    "ru": "Вроде бы все предельно ясно."
   },
   {
     "index": 918,
@@ -7349,7 +7349,7 @@
     "slot": 3716,
     "offset": 97506,
     "source": "I thought you wanted to hurt Dex, my mistake.",
-    "ru": "А я думал, ты хочешь насолить Дексу. Ошибся."
+    "ru": "А как же насолить Дексу? Я что-то путаю?"
   },
   {
     "index": 919,
@@ -7365,7 +7365,7 @@
     "slot": 4332,
     "offset": 97642,
     "source": "That's what you're not getting:  they're not our own.  Dex has been moving waste from the nuke plant that he can sell on the black market, and now he's planning on using the Masako to destroy the evidence.  If Ultor finds out what he's doing Dex is finished",
-    "ru": "В том-то и дело, что они нам не свои. Декс вывозит с АЭС отходы, чтобы сбыть их на черном рынке. Теперь он хочет руками Масако замести следы. Пронюхают об этом в Ultor - Дексу конец."
+    "ru": "Они нам не свои. Декс гонит отходы с АЭС на черный рынок.\nСледы заметут Масако. Узнают в Ultor - Дексу конец."
   },
   {
     "index": 921,
@@ -7373,7 +7373,7 @@
     "slot": 4784,
     "offset": 98162,
     "source": "There's a difference between science and war profiteering.  If we were into nuclear weapons we'd be selling to countries with a real economy, not some nut job that lives in a compound.",
-    "ru": "Одно дело наука, другое - наживаться на войне. Если бы мы и торговали ядерным оружием, то со странами с развитой экономикой, а не с каким-то психом, засевшим в бункере."
+    "ru": "Мы ученые, на войне не наживаемся. А ядерное оружие\nпродали бы развитой стране, а не психу из бункера."
   },
   {
     "index": 922,
@@ -7381,7 +7381,7 @@
     "slot": 2956,
     "offset": 98536,
     "source": "Dex wants to make his move tonight.  Together, we can stop him.",
-    "ru": "Декс начнет сегодня ночью. Вдвоем мы можем его остановить."
+    "ru": "Этой ночью Декс сделает свой ход.\nВместе мы его остановим."
   },
   {
     "index": 923,
@@ -7389,7 +7389,7 @@
     "slot": 1988,
     "offset": 98668,
     "source": "Dex left town last night, he requested an emergency transfer.",
-    "ru": "Декс еще вчера вечером уехал. Попросил о срочном переводе."
+    "ru": "Декс уехал вчера вечером.\nПопросил о срочном переводе."
   },
   {
     "index": 924,
@@ -7397,7 +7397,7 @@
     "slot": 1816,
     "offset": 98796,
     "source": "There was nothing I could do.",
-    "ru": "Я ничего не мог сделать."
+    "ru": "Ничего нельзя было сделать."
   },
   {
     "index": 925,
@@ -7413,7 +7413,7 @@
     "slot": 2364,
     "offset": 98884,
     "source": "How?  He knows you're trying to kill him; no way he's coming back.",
-    "ru": "Как? Декс знает, что ты хочешь его убить. Он не вернется."
+    "ru": "Декс знает, что ты хочешь его убить.\nС чего ему возвращаться?"
   },
   {
     "index": 927,
@@ -7437,7 +7437,7 @@
     "slot": 3036,
     "offset": 99108,
     "source": "Maybe.  It isn't your problem anymore right?",
-    "ru": "Может быть. Тебя это уже не касается, так?"
+    "ru": "Может быть. Но это уже не твоя забота?"
   },
   {
     "index": 930,
@@ -7461,7 +7461,7 @@
     "slot": 3364,
     "offset": 99320,
     "source": "The Stilwater Branch won't have any more unpleasantness with the Saints will we?",
-    "ru": "У нашего филиала в Стилвотере больше не будет проблем со Святыми, надеюсь?"
+    "ru": "Надеюсь, у филиала в Стилвотере\nбольше не будет проблем со Святыми?"
   },
   {
     "index": 933,
@@ -7485,7 +7485,7 @@
     "slot": 2012,
     "offset": 99578,
     "source": "I'm surprised you didn't call in sick.",
-    "ru": "Странно, что ты не взял больничный."
+    "ru": "Странно, что ты не на больничном."
   },
   {
     "index": 936,
@@ -7493,7 +7493,7 @@
     "slot": 1068,
     "offset": 99660,
     "source": "I'm head of security; I can do whatever I want.",
-    "ru": "Я начальник охраны. Что хочу, то и делаю."
+    "ru": "Я глава охраны. Что хочу, то и делаю."
   },
   {
     "index": 937,
@@ -7525,7 +7525,7 @@
     "slot": 4172,
     "offset": 99924,
     "source": "I can't I'm sorry, this transfer is a big opportunity for me...I need to leave tonight.",
-    "ru": "Прости, никак. Этот перевод открывает такие перспективы... Я должен уехать сегодня же."
+    "ru": "Не могу, прости. Этот перевод - мой шанс.\nМне нужно уехать сегодня же."
   },
   {
     "index": 941,
@@ -7557,7 +7557,7 @@
     "slot": 4152,
     "offset": 100286,
     "source": "I followed protocol; your machine's been wiped and paper files have been shredded.  Are you sure you can't wait a few days?  You're going to miss the company picnic.",
-    "ru": "Все по инструкции. Данные с компьютера стерты, бумаги уничтожены. Вы точно не можете подождать пару дней? Пропустите пикник компании."
+    "ru": "Все по инструкции. Диск стерт, бумаги в шредере.\nМожет, подождете пару дней? А то пропустите пикник."
   },
   {
     "index": 945,
@@ -7565,7 +7565,7 @@
     "slot": 4412,
     "offset": 100622,
     "source": "With respect sir, you had me call in every favor you had to get an immediate transfer.  It doesn't look like this is a step up for you.",
-    "ru": "При всем уважении, сэр, ради срочного перевода вы велели мне обзвонить всех, кто вам хоть чем-то обязан. На повышение это не похоже."
+    "ru": "Сэр, ради срочного перевода вы велели мне обзвонить всех,\nкто вам хоть чем-то обязан. На повышение это не похоже."
   },
   {
     "index": 946,
@@ -7581,7 +7581,7 @@
     "slot": 4568,
     "offset": 100966,
     "source": "Look out! [format][color:red]Masako forces[/format] are firing rockets at the truck",
-    "ru": "Берегитесь! [format][color:red]Масако[/format] бьют по грузовику из гранатометов"
+    "ru": "Внимание! [format][color:red]Бойцы Масако[/format] бьют по грузовику ракетами!"
   },
   {
     "index": 948,
@@ -7765,7 +7765,7 @@
     "slot": 3656,
     "offset": 103640,
     "source": "[image:ui_dlc_menu_icon]Ronin Jacket",
-    "ru": "[image:ui_dlc_menu_icon]Куртка Ронин"
+    "ru": "[image:ui_dlc_menu_icon]Куртка Ronin"
   },
   {
     "index": 971,
@@ -7821,7 +7821,7 @@
     "slot": 2088,
     "offset": 104224,
     "source": "[image:ui_dlc_menu_icon]Bunny Slippers",
-    "ru": "[image:ui_dlc_menu_icon]Тапочки-зайцы"
+    "ru": "[image:ui_dlc_menu_icon]Тапки-зайцы"
   },
   {
     "index": 978,
